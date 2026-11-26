@@ -64,7 +64,7 @@
 \begin{abstract}
 \centering \textbf{Abstract}
 \begin{justify}
-We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: pooled over pseudorapidity $n_{\mathrm{SD}}$ leads, but binned in pseudorapidity $n_{\mathrm{subjets}}$ leads in every bin measured. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore tightens as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
+We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: pooled over pseudorapidity $n_{\mathrm{SD}}$ has the larger ROC area, but binned in pseudorapidity $n_{\mathrm{subjets}}$ has the larger area in every bin. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore tightens as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
 \end{justify}
 \end{abstract}
 
@@ -79,7 +79,7 @@ substructure~\cite{Gallicchio_2013,gras2017systematics}. At leading logarithmic
 accuracy the two radiate in proportion to the colour charge of the parton that
 made them, and the ratio $C_A / C_F = 2.25$ sets how far apart they can
 be~\cite{Ellis:1991qcd,PDG_QCD}. Any observable built from the energy and
-angles inside a jet picks up part of that difference, which is why so many have
+angles inside a jet picks up part of that difference, which is why many such observables have
 been proposed. The list runs from the jet shapes and subjet multiplicities
 measured at LEP and
 HERA~\cite{opal1993study,aleph2000measurements,zeus1998measurement,Chekanov_2008},
@@ -92,9 +92,9 @@ how much data there is, and how much weight one puts on being able to read the
 result physically.
 
 The Electron-Ion Collider~(EIC), under construction at Brookhaven National
-Laboratory~\cite{Accardi:2012qut,khalek2022science}, will be a cleaner place to
-study jet substructure than a $pp$ collider, and jets are expected to play a
-large part in its programme~\cite{PhysRevD_101,Arratia_2020}. Photoproduction
+Laboratory~\cite{Accardi:2012qut,khalek2022science}, will provide a new environment for jet-substructure studies, and jets are
+expected to play a large part in its
+programme~\cite{PhysRevD_101,Arratia_2020}. Photoproduction
 there sits in its own kinematic region: jets are softer than at HERA, direct and
 resolved photon processes mix in proportions that change smoothly with
 $\sqrt{s}$, and there is far less underlying-event activity than in $pp$
@@ -118,20 +118,26 @@ the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on the same jets,
 reconstructed the same way, at four centre-of-mass energies covering HERA and
 the three EIC energies.
 
-There is a second reason to do this. $n_{\mathrm{SD}}$ is widely expected to
-beat $n_{\mathrm{subjets}}$, because at leading logarithmic accuracy its count
-approaches the $C_A / C_F$ ratio per hard splitting. Whether that holds in the
+There is a second reason to do this. At leading logarithmic accuracy the ratio of the mean $n_{\mathrm{SD}}$ in
+gluon and quark jets tends to $C_A / C_F$~\cite{Frye:2017yrw}, which makes it a
+natural candidate for quark/gluon discrimination. Whether that holds in the
 soft, low-$E_T$ EIC regime, and how either counting observable does against a
 continuous one like $\Psi(r)$, is what we set out to measure.
 
-The integrated jet shape wins at every energy we looked at, and the ordering
-$\Psi(r=0.3) > n_{\mathrm{SD}} > n_{\mathrm{subjets}}$ holds in every sample.
-The order of the two counting observables, though, flips once the measurement
-is binned in pseudorapidity instead of pooled. We trace that to the resolution
-scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its
-transverse momentum and so tightens as $\cosh\eta$. We explain the win of
-$\Psi(r)$ by what the observables do with the jet: one adds up the whole thing,
-the others count pieces of it. We then say what this means for a first EIC
+We find two main results. First, when all jets in the analysis window are
+pooled, the integrated jet shape gives the best discrimination at every energy,
+followed by $n_{\mathrm{SD}}$ and then $n_{\mathrm{subjets}}$. Second, the
+order of the two counting observables depends on how the jets are grouped:
+inclusively $n_{\mathrm{SD}}$ performs better, but when the jets are divided
+into pseudorapidity bins $n_{\mathrm{subjets}}$ performs better in every bin.
+We show that this happens because the resolution scale of
+$n_{\mathrm{subjets}}$ is set by the jet energy, not by its transverse
+momentum, and therefore changes with the jet pseudorapidity as $\cosh\eta$. We
+also find that the ratio of the mean $n_{\mathrm{SD}}$ in gluon and quark jets
+is $1.27$ at $\sqrt{s} = 300$~GeV, well below $C_A / C_F$. We attribute the
+better performance of $\Psi(r)$ to the fact that it uses all constituents of
+the jet, while the two counting observables count only the emissions above a
+threshold. We end with a discussion of what these results mean for a first EIC
 measurement.
 
 The paper is laid out as follows. Section~\ref{sec:generation} covers the event
@@ -145,18 +151,22 @@ mean for the EIC. Section~\ref{sec:conclusion} concludes.
 
 \section{Event generation and jet reconstruction}\label{sec:generation}
 
-We generate events with \textsc{Pythia}~8.312~\cite{10.21468/SciPostPhysCodeb.8}
-using asymmetric $ep$ beams. The photon is quasi-real
-(\texttt{PDF:beamB2gamma = on}): we require $Q^2 < 1~\mathrm{GeV}^2$, which is
-what makes the process photoproduction.
-\textsc{Pythia} mixes the direct and resolved contributions on its own
-(\texttt{Photon:ProcessType = 0}); \texttt{HardQCD:all} provides the Born
-$2\to2$ matrix elements for the resolved photon and \texttt{PhotonParton:all}
-those for the pointlike one. We set the multiparton-interaction parameter
-$p_{T0}^{\mathrm{ref}} = 3.0$~GeV everywhere.
+Events are generated with PYTHIA~8.312~\cite{10.21468/SciPostPhysCodeb.8}
+for $ep$ collisions with unequal beam energies\footnote{The PYTHIA
+settings are \texttt{PDF:beamB2gamma = on}, \texttt{Photon:Q2max = 1},
+\texttt{Photon:ProcessType = 0}, \texttt{HardQCD:all = on} and
+\texttt{PhotonParton:all = on}.}. We select photoproduction by requiring the
+photon virtuality to be small, $Q^2 < 1~\mathrm{GeV}^2$. Both direct and
+resolved photon processes are simulated. In the direct process the photon takes
+part in the hard scattering as a point-like particle; in the resolved process
+it first fluctuates into quarks and gluons, one of which takes part in the
+scattering.
+%We set the multiparton-interaction parameter $p_{T0}^{\mathrm{ref}} = 3.0$~GeV everywhere.
 
-We simulate four beam setups --- one HERA reference and the three EIC
-energies --- with $10^6$ events each. Table~\ref{tab:samples} lists them.
+We simulate four beam energy settings, with $10^6$ events each: the three EIC
+energies and one HERA energy for reference. They are listed in
+Table~\ref{tab:samples}, together with the number of jets that pass the
+selection described below.
 
 \begin{table}[htbp]
 \caption{Beam configurations and dijet yields inside the analysis window
@@ -178,40 +188,54 @@ $[\mathrm{GeV}]$ & [GeV] & [GeV] & [GeV] & & & \\
 \end{ruledtabular}
 \end{table}
 
-We label each event by the flavours of the two outgoing partons of the hard
-$2\to2$ process, which we read straight from the \textsc{Pythia} process code.
-Two outgoing quarks (codes 112, 114, 116, 121--124 for the resolved photon;
-271--273 and 281--283 for boson--gluon fusion) give QQ; two outgoing gluons
-(111, 115) give GG; one of each (113 for the resolved photon; 274 and 284 for
-QCD Compton) gives GQ. We checked every generated event: the labelling is
-self-consistent to better than $99.99\%$ in all four samples, with only
-$\mathcal{O}(10)$ events per sample leaking in from process 284. We use QQ and
-GG as the two classes to separate. A GQ event contains one jet of each flavour,
-so its jets carry no class label of their own, and we drop them.
+Each event is labelled by the two partons that leave the hard scattering,
+using the PYTHIA process code. An event with two outgoing quarks is
+labelled QQ, one with two outgoing gluons GG, and one with a quark and a gluon
+GQ. The process codes for each label are given in Table~\ref{tab:codes}.
+
+\begin{table}[htbp]
+\caption{PYTHIA process codes assigned to each event label.}
+\label{tab:codes}
+\begin{ruledtabular}
+\begin{tabular}{lll}
+Label & Resolved photon & Direct photon \\
+\colrule
+QQ & 112, 114, 116, 121--124 & 271--273, 281--283 \\
+GG & 111, 115 & --- \\
+GQ & 113 & 274, 284 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+Only QQ and GG events are used in the comparison. In a QQ event both jets come
+from quarks, and in a GG event both come from gluons, so every jet has a known
+type. A GQ event has one jet of each type, and the event label does not
+identify the type of an individual jet, so these events are not used.
 
 We build jets with \textsc{FastJet}~3~\cite{Cacciari_2012} using
-anti-$k_T$~\cite{Cacciari:2008gp} at $R = 1.0$. A final-state particle joins the
+anti-$k_T$~\cite{Cacciari:2008gp} at $R = 1.0$, as done in the companion
+paper~\cite{Singh:2026photo}. A final-state particle joins the
 clustering if $p_T > 0.1$~GeV and $|\eta| < 5$. We keep events with exactly two
 jets in $-4 < \eta < 4$, the leading jet above $E_T = 10$~GeV and the subleading
-one above $7$~GeV. Asking for exactly two jets removes events with extra hard
-radiation between the jet directions, which in boson--gluon fusion can come from
-colour exchange between the outgoing partons.
+one above $7$~GeV. Requiring exactly two jets removes events with additional
+hard radiation.
 
-Reconstruction keeps jets over the full $-4 < \eta < 4$, but every result in
-this paper is quoted inside $-1 \le \eta < 2$. That window is the union of the
-four pseudorapidity bins used throughout, so the inclusive and the binned
-numbers are always drawn from the same jets and the per-bin counts sum exactly
-to the inclusive ones. Section~\ref{sec:etabins} shows why the restriction
+%Reconstruction keeps jets over the full $-4 < \eta < 4$, but every result in
+%this paper is quoted inside $-1 \le \eta < 2$. That window is the union of the
+%four pseudorapidity bins used throughout, so the inclusive and the binned
+%numbers are always drawn from the same jets and the per-bin counts sum exactly
+%to the inclusive ones. 
+Section~\ref{sec:etabins} shows why the restriction
 matters: the behaviour of $n_{\mathrm{subjets}}$ changes sharply in the forward
 region, and mixing that region into an ``inclusive'' number conflates two
 different effects.
 
-One point matters more than any other here: \emph{all three observables are
-computed on the same jets, in the same event loop}. Same jet definition, same
-cuts, same $E_T$ thresholds, at all four energies. Every jet gives a matched
-triplet $(\Psi(0.3),\,n_{\mathrm{SD}},\,n_{\mathrm{subjets}})$, so any
-difference in performance between the three comes from the observables
-themselves and not from the samples or the reconstruction.
+All three observables are computed on the same jets, with the same jet
+definition, selection cuts and $E_T$ thresholds at all four energies. Each jet
+therefore has a matched triplet
+$(\Psi(0.3),\,n_{\mathrm{SD}},\,n_{\mathrm{subjets}})$, and any difference
+in performance between the three is due to the observables themselves and not
+to the samples or the reconstruction.
 
 \section{Substructure observables}\label{sec:observables}
 
@@ -224,35 +248,46 @@ that falls inside a cone of radius $r$ around the jet axis,
 \sum_{i \,\in\, \mathrm{jet}} E_{T,i}\;\Theta\!\left(r - \Delta R_i\right),
 \label{eq:psi}
 \end{equation}
-where $\Delta R_i = \sqrt{(\Delta\eta_i)^2 + (\Delta\phi_i)^2}$ is how far
-constituent $i$ sits from the jet axis and $\Theta$ is the step function. By
-construction $\Psi(R) = 1$. We read $\Psi$ at $r = 0.3$, the working point of the
-companion analysis~\cite{Singh:2026photo} and the value the archival ZEUS
-measurements are quoted
-at~\cite{zeus1998measurement,Chekanov_2008,chekanov2008three}.
+where $\Delta R_i = \sqrt{(\Delta\eta_i)^2 + (\Delta\phi_i)^2}$ is the distance
+of constituent $i$ from the jet axis and $\Theta$ is the step function. By
+construction $\Psi(r = R) = 1$. We use $r = 0.3$ as the working point for the
+gluon-jet classification, as in the companion
+analysis~\cite{Singh:2026photo} and in the ZEUS
+measurements~\cite{zeus1998measurement,Chekanov_2008,chekanov2008three}.
 
-Quark jets are more collimated than gluon jets of the same $E_T$, so they have
-the larger $\Psi(0.3)$. The other two observables run the other way, larger for
-gluons, so we build the ROC for $\Psi$ from $-\Psi(0.3)$ and keep one convention
-throughout.
+Quark jets are more collimated than gluon jets of the same $E_T$, so on average
+a quark jet has a larger $\Psi(0.3)$ than a gluon jet. The two multiplicities
+defined below behave in the opposite way: gluon jets radiate more, and therefore
+have on average larger $n_{\mathrm{subjets}}$ and $n_{\mathrm{SD}}$. To have a
+common convention in which a larger value always indicates a more gluon-like
+jet, we use $-\Psi(0.3)$ as the discriminant when building the ROC curve in
+Sec.~\ref{sec:roc}.
 
-$\Psi(r)$ has no threshold anywhere in it. Every constituent contributes,
-weighted by its transverse energy, and nothing is thrown away.
+$\Psi(r)$ is computed directly from the jet constituents. Unlike the two
+multiplicities, it needs no reclustering of the jet and no resolution parameter
+such as $y_{\mathrm{cut}}$ or $z_{\mathrm{cut}}$. Every constituent of the jet
+enters the sum in Eq.~(\ref{eq:psi}), weighted by its transverse energy, and
+the only parameter is the radius $r$.
 
 \subsection{Exclusive $k_T$ subjet multiplicity}
 
-We recluster the constituents of each anti-$k_T$ jet with the
-longitudinally-invariant $k_T$ algorithm~\cite{Catani:1993hr} at the same
-$R = 1$, using the pair distance
-$d_{ij} = \min(p_{T,i}^2, p_{T,j}^2)\,\Delta R_{ij}^2/R^2$. We stop once every
-remaining pair has $d_{ij} > y_{\mathrm{cut}}\,Q^2$, and $n_{\mathrm{subjets}}$
-is how many proto-jets are left. We take $y_{\mathrm{cut}} = 5\times10^{-4}$,
-the HERA convention, so the result can be compared with the archival data.
+The subjet multiplicity is obtained by reclustering the constituents of each
+anti-$k_T$ jet with the longitudinally-invariant $k_T$
+algorithm~\cite{Catani:1993hr} at the same $R = 1$, as in the HERA
+measurements of jet substructure~\cite{Chekanov2004-te}. The distance between
+two objects $i$ and $j$ is
+$d_{ij} = \min(p_{T,i}^2, p_{T,j}^2)\,\Delta R_{ij}^2/R^2$. Pairs are merged
+in order of increasing $d_{ij}$ until every remaining pair satisfies
+$d_{ij} > y_{\mathrm{cut}}\,Q^2$. The objects that remain at this point are
+the subjets, and $n_{\mathrm{subjets}}$ is their number. We take
+$y_{\mathrm{cut}} = 5\times10^{-4}$, a value used in the HERA
+measurements~\cite{Chekanov2004-te}.
 
-The catch is that $y_{\mathrm{cut}}Q^2$ is an \emph{absolute} momentum scale,
-about $0.2~\mathrm{GeV}^2$ for a 20~GeV jet. Hard perturbative splittings pass
-it, but so does soft wide-angle radiation. Section~\ref{sec:results} shows what
-this costs.
+The resolution scale $y_{\mathrm{cut}}\,Q^2$ is not a fixed fraction of the jet
+transverse momentum. In the implementation used here, $Q$ is the sum of the
+constituent energies, so the scale is set by the jet energy and depends on the
+jet pseudorapidity. Section~\ref{sec:scale} derives the resulting threshold and
+Sec.~\ref{sec:etabins} shows its effect on the discrimination.
 
 \subsection{Iterated soft-drop multiplicity}
 
@@ -272,17 +307,18 @@ z_i \;=\; \frac{p_{T,2}}{p_{T,1} + p_{T,2}}, \qquad
 \end{equation}
 We recluster the constituents with the Cambridge/Aachen
 algorithm~\cite{Dokshitzer:1997in,Wobisch:1998wt} at $R_0 = R$. C/A clusters
-purely by angle, so undoing it gives an angle-ordered sequence of splittings ---
-the same ordering a coherent QCD shower produces. We then walk the tree from the
-root, always following the harder prong, and add one to the counter each time
-Eq.~(\ref{eq:nsd}) is satisfied. Unlike the soft-drop
-groomer~\cite{Larkoski:2014wba}, we never discard the softer prong and we do not
-stop at the first splitting that passes. That is what makes the observable
-\emph{iterated}.
+purely by angle, so undoing it gives an angle-ordered sequence of splittings,
+the same ordering as in a coherent QCD shower. The clustering tree is then
+declustered from the root, following the harder prong at each step, and
+$n_{\mathrm{SD}}$ is incremented each time Eq.~(\ref{eq:nsd}) is satisfied.
+Unlike the soft-drop groomer~\cite{Larkoski:2014wba}, the softer prong is not
+removed from the jet and the declustering does not stop at the first splitting
+that passes; the condition is applied iteratively along the whole primary
+branch.
 
 We use $z_{\mathrm{cut}} = 0.1$ and $\beta = 0$, so the cut is simply $z > 0.1$
-regardless of angle --- the modified mass-drop condition of
-Ref.~\cite{Dasgupta:2013ihk}, applied over and over. At leading logarithmic
+regardless of angle. This is the modified mass-drop condition of
+Ref.~\cite{Dasgupta:2013ihk}, applied at every splitting of the primary branch. At leading logarithmic
 accuracy the emission density along the primary branch is proportional to the
 colour Casimir of the initiating parton, which gives
 \begin{equation}
@@ -293,42 +329,43 @@ colour Casimir of the initiating parton, which gives
 \end{equation}
 in the asymptotic limit.
 
-The important difference from $n_{\mathrm{subjets}}$ is that the cut is on the
-dimensionless fraction $z$, not on an absolute momentum. At $\beta = 0$,
-$n_{\mathrm{SD}}$ therefore barely changes if the jet momentum scale changes.
-This one property drives most of what separates the two counting observables
-below.
+The cut is on the dimensionless momentum fraction $z$, with a threshold that
+is the same for every jet. At $\beta = 0$, $n_{\mathrm{SD}}$ is therefore
+insensitive to the jet momentum scale and to the jet pseudorapidity. This is the
+main difference from $n_{\mathrm{subjets}}$, and it accounts for most of the
+difference in behaviour between the two counting observables in
+Sec.~\ref{sec:results}.
 
 \section{ROC construction and figures of merit}\label{sec:roc}
 
 For a discriminant $X$ with the convention that gluon jets have the larger
 value, we take jets from GG events as signal and jets from QQ events as
-background. A cut at threshold $c$ keeps every jet with $X \ge c$, and we
-record what fraction of each class survives it:
+background. A cut at threshold $c$ selects every jet with $X \ge c$. The
+fraction of each class that passes the cut is
 \begin{equation}
 \varepsilon_{\mathrm{GG}}(c) = \Pr(X \ge c \mid \mathrm{GG}), \qquad
 \bar{\varepsilon}_{\mathrm{QQ}}(c) = \Pr(X \ge c \mid \mathrm{QQ}).
 \end{equation}
-The two mean opposite things, and the bar is there to keep them apart.
-$\varepsilon_{\mathrm{GG}}$ is the \emph{gluon-jet efficiency}: the fraction of
-the jets we want that the cut keeps, so bigger is better.
-$\bar{\varepsilon}_{\mathrm{QQ}}$ is the \emph{quark-jet mistag rate}: the
-fraction of the jets we want to throw out that get through anyway, so smaller
-is better. No cut improves one without also moving the other, and that
-trade-off is what the ROC curve shows.
-The ROC curve is what
-$\bigl(\bar{\varepsilon}_{\mathrm{QQ}}(c), \varepsilon_{\mathrm{GG}}(c)\bigr)$ traces
-out as $c$ sweeps across the range of $X$. For the two counting observables $c$
-runs over integers, so the curve is piecewise linear with one node per cut you
-can actually make; for $\Psi(0.3)$ it runs over a fine grid. The area under the
-curve,
+Here $\varepsilon_{\mathrm{GG}}$ is the \emph{gluon-jet efficiency}, the
+fraction of signal jets that pass the cut, and
+$\bar{\varepsilon}_{\mathrm{QQ}}$ is the \emph{quark-jet mistag rate}, the
+fraction of background jets that pass the same cut. The bar marks it as a
+background quantity. A good discriminant has a large
+$\varepsilon_{\mathrm{GG}}$ at a small $\bar{\varepsilon}_{\mathrm{QQ}}$.
+Both decrease as $c$ is raised, and the ROC curve shows the trade-off between
+them: it is the set of points
+$\bigl(\bar{\varepsilon}_{\mathrm{QQ}}(c), \varepsilon_{\mathrm{GG}}(c)\bigr)$
+obtained as $c$ is varied over the range of $X$. For the two counting
+observables $c$ takes integer values, so the curve is piecewise linear with one
+node per integer threshold; for $\Psi(0.3)$ $c$ is varied over 400 equally
+spaced values. The area under the curve,
 \begin{equation}
 \mathrm{AUC} \;=\; \int_0^1 \varepsilon_{\mathrm{GG}}\,
 \mathrm{d}\bar{\varepsilon}_{\mathrm{QQ}},
 \end{equation}
-we get by trapezoidal integration over the nodes sorted by increasing
-$\bar{\varepsilon}_{\mathrm{QQ}}$. An AUC of $0.5$ means no discrimination at all and
-$1$ means perfect separation.
+is computed by trapezoidal integration over the nodes, ordered by increasing
+$\bar{\varepsilon}_{\mathrm{QQ}}$. An AUC of $0.5$ corresponds to no
+discrimination and an AUC of $1$ to perfect separation.
 
 Alongside the AUC we quote the mean separation
 \begin{equation}
@@ -337,17 +374,18 @@ Alongside the AUC we quote the mean separation
      {\sqrt{\sigma^2_{\mathrm{QQ}} + \sigma^2_{\mathrm{GG}}}},
 \label{eq:sep}
 \end{equation}
-which only sees the shift in the means, while the AUC also picks up differences
-in the shape of the distributions. Comparing the two is useful: if
-$\mathcal{S}$ is small but the per-bin AUC is large, the class separation is
-being washed out by a spread that carries no class information.
+which depends only on the difference of the class means relative to their
+widths, while the AUC is also sensitive to the shapes of the distributions. The
+two are complementary: a small $\mathcal{S}$ together with a large per-bin AUC
+indicates that the distributions are broadened by a source that carries no
+class information.
 
-It is worth saying plainly what the ROC adds over the fixed-cut analysis of the
-companion paper~\cite{Singh:2026photo}. There, a jet is called thin if
+The ROC curve extends the fixed-cut analysis of the companion
+paper~\cite{Singh:2026photo}. There, a jet is called thin if
 $\Psi(0.3) > 0.8$ and thick if
-$\Psi(0.3) < 0.6$, and the purity of the resulting samples is quoted. That is
-one operating point. The ROC gives the whole curve, so the purity at any other
-working point follows immediately: for starting populations $N_{\mathrm{QQ}}$,
+$\Psi(0.3) < 0.6$, and the purity of the resulting samples is quoted. This
+corresponds to a single working point. The ROC curve covers all working points,
+and the purity at any of them follows directly: for starting populations $N_{\mathrm{QQ}}$,
 $N_{\mathrm{GG}}$ and $N_{\mathrm{GQ}}$,
 \begin{equation}
 \mathrm{Purity}_{\mathrm{GG}} =
@@ -430,8 +468,9 @@ in AUC between 64 and 300~GeV.}
 \label{fig:auc_vs_energy}
 \end{figure}
 
-So $n_{\mathrm{SD}}$ leads $n_{\mathrm{subjets}}$ inclusively at every energy
-above the lowest, by a roughly constant $0.03$ in AUC: the gaps are $0.001$,
+Inclusively, $n_{\mathrm{SD}}$ has a larger AUC than $n_{\mathrm{subjets}}$
+at every energy above the lowest, by a roughly constant $0.03$: the differences
+are $0.001$,
 $0.034$, $0.028$ and $0.033$ at 64, 105, 141 and 300~GeV. The next two sections
 show that this ordering does not survive binning, and explain why.
 
@@ -461,7 +500,7 @@ $\Delta R \sim R$, the effective cut runs from $z_{\mathrm{eff}} \simeq 0.022$
 at $\eta = 0$ to $0.053$ at $\eta = 1.5$ and $0.137$ at $\eta = 2.5$.
 $n_{\mathrm{SD}}$, by contrast, cuts at $z > z_{\mathrm{cut}} = 0.1$ everywhere.
 
-Equation~(\ref{eq:zeff}) makes a sharp prediction. Counting observables
+Equation~(\ref{eq:zeff}) leads to a testable prediction. Counting observables
 accumulate emissions logarithmically, $\langle n\rangle \propto C_R\ln(1/z)$, so
 $\langle n_{\mathrm{subjets}}\rangle$ should fall linearly in $\ln\cosh\eta$ at
 fixed $p_T$. Measured on HERA-300 quark jets with $11 < p_T < 16$~GeV, it does:
@@ -503,7 +542,7 @@ $n_{\mathrm{SD}}$ untouched.}
 \label{fig:dist_comparison}
 \end{figure*}
 
-This also settles which of the two counting observables carries more
+This also indicates which of the two counting observables carries more
 information. Where $z_{\mathrm{eff}} \ll z_{\mathrm{cut}}$, that is in the
 central region, $n_{\mathrm{subjets}}$ resolves emissions roughly five times
 softer than $n_{\mathrm{SD}}$ and so samples a larger slice of the
@@ -539,9 +578,9 @@ where the sample has too few jets there.}
 \end{figure*}
 
 This reverses the ordering of the two counting observables. Inclusively
-$n_{\mathrm{SD}}$ is ahead at three of the four energies, by about $0.03$. In
-every one of the fourteen $\eta$ bins we can measure, $n_{\mathrm{subjets}}$ is
-ahead instead, by between $0.027$ and $0.072$. There is no exception. Which of
+$n_{\mathrm{SD}}$ has the larger AUC at three of the four energies, by about
+$0.03$. In each of the fourteen $\eta$ bins with sufficient statistics,
+$n_{\mathrm{subjets}}$ has the larger AUC, by between $0.027$ and $0.072$. Which of
 the two counting observables looks better is therefore not a property of the
 observables on their own: it depends entirely on whether the measurement is
 quoted inclusively or differentially.
@@ -573,21 +612,21 @@ Eq.~(\ref{eq:zeff}) entering through the back door.
 
 Since that conclusion could be an artefact of one particular choice of bins, we
 repeated the exercise with uniform bins of varying width over a fixed range
-$-1 < \eta < 2$, so that the widest case is the genuine pooled limit of the same
+$-1 \le \eta < 2$, so that the widest case is the genuine pooled limit of the same
 jets. Table~\ref{tab:binwidth} and Fig.~\ref{fig:auc_vs_binwidth} give the
 jet-weighted mean AUC as the bin width shrinks from $3$ (one bin) to $0.25$
 (twelve bins). $\Psi(0.3)$ and $n_{\mathrm{SD}}$ move by no more than $0.007$
 across that whole range. $n_{\mathrm{subjets}}$ climbs by $0.055$ at 64~GeV and
 by $0.094$ at 300~GeV, rising monotonically as the bins narrow and flattening off
-below a width of about $0.5$. It is already ahead of $n_{\mathrm{SD}}$ at a width
-of $1.5$ and stays ahead as the bins narrow further; only in the fully pooled
-limit does $n_{\mathrm{SD}}$ lead. The effect is therefore not a feature of the
+below a width of about $0.5$. Its AUC already exceeds that of $n_{\mathrm{SD}}$ at a width
+of $1.5$ and remains larger as the bins narrow further; only in the fully pooled
+limit is the AUC of $n_{\mathrm{SD}}$ the larger one. The effect is therefore not a feature of the
 binning we happened to pick. It is controlled by how much jet-kinematic spread
 each bin still contains.
 
 \begin{table}[htbp]
 \caption{Jet-weighted mean AUC as a function of $\eta$ bin width, for uniform
-bins over $-1 < \eta < 2$. A width of $3$ is a single pooled bin. Bins holding
+bins over $-1 \le \eta < 2$. A width of $3$ is a single pooled bin. Bins holding
 fewer than 100 jets of either class are dropped, which at 64 and 105~GeV removes
 most of the narrowest binning; those two entries rest on limited statistics.}
 \label{tab:binwidth}
@@ -618,14 +657,14 @@ $\sqrt{s}$ [GeV] & width & $\Psi(r=0.3)$ & $n_{\mathrm{SD}}$ & $n_{\mathrm{subje
 \centering
 \includegraphics[width=0.94\textwidth]{figures/fig_auc_vs_binwidth.pdf}
 \caption{Jet-weighted mean AUC against $\eta$ bin width, for uniform bins over
-$-1 < \eta < 2$. A width of $3$ is the pooled limit. $\Psi(0.3)$ and
+$-1 \le \eta < 2$. A width of $3$ is the pooled limit. $\Psi(0.3)$ and
 $n_{\mathrm{SD}}$ are flat; $n_{\mathrm{subjets}}$ rises steadily as the bins
-narrow and overtakes $n_{\mathrm{SD}}$ near a width of $1.5$.}
+narrow and already exceeds $n_{\mathrm{SD}}$ at a width of $1.5$.}
 \label{fig:auc_vs_binwidth}
 \end{figure*}
 
-$\Psi(0.3)$ is the best of the three either way. It leads in every bin, at every
-width, at every energy.
+$\Psi(0.3)$ has the largest AUC of the three in every bin, at every bin width
+and at every energy.
 
 \subsection{Colour-factor content}
 
@@ -635,14 +674,13 @@ $\langle n_{\mathrm{SD}}\rangle_{\mathrm{GG}} /
 leading-logarithmic expectation $C_A/C_F = 2.25$ of Eq.~(\ref{eq:casimir}). That
 is well short of the asymptotic value, and it should be: the LL result assumes
 plenty of logarithmic room for primary-branch emissions, while a 10--20~GeV jet
-at $z_{\mathrm{cut}} = 0.1$ only has a handful of splittings that qualify. The
-counting observable is working far from the regime where its colour-factor
-argument is sharp, and that puts a ceiling on what any counting tagger can do in
-this kinematic range.
+at $z_{\mathrm{cut}} = 0.1$ only has a handful of splittings that qualify. In this
+kinematic range $n_{\mathrm{SD}}$ is therefore far from the regime in which the
+leading-logarithmic expectation applies.
 
 \section{Discussion}\label{sec:discussion}
 
-\subsection{Why the integrated observable wins}
+\subsection{Performance of the integrated jet shape}
 
 The three observables differ in how much of the jet they use. Both counting
 observables boil the jet down to a count of splittings above a threshold. They
@@ -650,17 +688,15 @@ throw away everything below it and treat everything above it the same. The
 integrated jet shape sets no threshold at all: every constituent counts, in
 proportion to its transverse energy, and the radial profile covers hard and soft
 emissions alike. When there are only a few splittings above threshold to begin
-with --- and Sec.~\ref{sec:results} shows that is the case here --- throwing away
-the rest is expensive. The colour-flow information $n_{\mathrm{SD}}$ holds in
-discrete form is also in $\Psi(r)$, in continuous form, and at these jet energies
-the continuous form keeps more of it.
+with --- and Sec.~\ref{sec:results} shows that is the case here --- the information
+below the threshold is a large part of the total.
 
 Robustness is the second reason. Apart from the choice of $r$, $\Psi(r)$ has no
 tagging parameter, and $r$ is less a tuning knob than a choice of where to read a
 profile you have measured in full. $n_{\mathrm{SD}}$ comes with
 $(z_{\mathrm{cut}}, \beta)$ and $n_{\mathrm{subjets}}$ with $y_{\mathrm{cut}}$,
-and each of those thresholds interacts with the underlying event and the proton
-remnant in ways that have to be pinned down before the tagger can be trusted. For
+and each of those thresholds has to be chosen before the observable can be
+used. For
 a first measurement at a facility with no data yet, having fewer such choices to
 defend is worth a lot.
 
@@ -677,11 +713,12 @@ with $n_{\mathrm{SD}}$, for which no $ep$ measurement exists.
 
 The choice between the two counting observables is not settled in the abstract:
 it follows from how the measurement is presented. If the result is quoted
-inclusively in $\eta$, use $n_{\mathrm{SD}}$, which is untouched by pooling and
-leads by about $0.03$ in AUC. If it is quoted differentially, which is the more
-natural way to publish, use $n_{\mathrm{subjets}}$, which leads in every bin we
-can measure. Section~\ref{sec:etabins} shows that bins of width $1.5$ or
-narrower are already enough to put $n_{\mathrm{subjets}}$ ahead.
+inclusively in $\eta$, use $n_{\mathrm{SD}}$, which is unaffected by pooling and
+has the larger AUC by about $0.03$. If it is quoted differentially, which is the more
+natural way to publish, use $n_{\mathrm{subjets}}$, which has the larger AUC in every
+bin. Section~\ref{sec:etabins} shows that bins of width $1.5$ or
+narrower are sufficient for $n_{\mathrm{subjets}}$ to outperform
+$n_{\mathrm{SD}}$.
 
 There is also a third option, which this analysis points to but does not pursue.
 Since the problem is the $\cosh\eta$ in Eq.~(\ref{eq:zeff}), it can be removed
@@ -702,12 +739,12 @@ We have compared three quark/gluon discriminants --- the integrated jet shape
 $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$,
 and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on the same
 anti-$k_T$ jets from PYTHIA~8 photoproduction events at HERA and at the three EIC
-energies. Four things came out of it.
+energies. The main findings are as follows.
 
 \textit{First}, the integrated jet shape separates gluons from quarks best in
 every sample, with ROC AUCs of $0.746$, $0.767$, $0.758$ and $0.772$ at
 $\sqrt{s} = 64$, $105$, $141$ and $300$~GeV. The iterated soft-drop multiplicity
-follows at $0.656$--$0.684$, and the subjet multiplicity trails at
+follows at $0.656$--$0.684$, and the subjet multiplicity gives
 $0.641$--$0.655$. All three are close to flat in $\sqrt{s}$.
 
 \textit{Second}, which of the two counting observables is better depends on how
@@ -722,20 +759,21 @@ $\langle n_{\mathrm{subjets}}\rangle$ falls linearly in $\ln\cosh\eta$ is
 confirmed at $r^2 = 0.991$. Pooled over $\eta$, $n_{\mathrm{subjets}}$ is
 therefore a different measurement in each part of the range, and the resulting
 dilution puts $27$--$39\%$ of its HERA-300 variance in the between-bin term
-against under $0.2\%$ for $n_{\mathrm{SD}}$; inclusively $n_{\mathrm{SD}}$ wins
-by about $0.03$. Bin in $\eta$ and the dilution goes away, the ordering reverses,
-and $n_{\mathrm{subjets}}$ leads in all fourteen bins by $0.027$ to $0.072$ ---
-because where its threshold is soft it resolves emissions about five times
-softer than $n_{\mathrm{SD}}$ does. A scan over bin width shows it already
-ahead at $\Delta\eta = 1.5$, while $\Psi(0.3)$ and $n_{\mathrm{SD}}$ shift by
+against under $0.2\%$ for $n_{\mathrm{SD}}$; inclusively $n_{\mathrm{SD}}$ has the
+larger AUC by about $0.03$. When the jets are binned in $\eta$ the dilution is
+removed and the ordering reverses: $n_{\mathrm{subjets}}$ has the larger AUC in
+all fourteen bins, by $0.027$ to $0.072$, because in the central region it
+resolves emissions about five times softer than $n_{\mathrm{SD}}$ does. A scan
+over bin width shows that its AUC already exceeds that of $n_{\mathrm{SD}}$
+at $\Delta\eta = 1.5$, while $\Psi(0.3)$ and $n_{\mathrm{SD}}$ shift by
 less than $0.007$ across the entire scan.
 
-\textit{Third}, the integrated jet shape wins because it uses the whole radial
+\textit{Third}, we attribute the better performance of the integrated jet
+shape to the fact that it uses the whole radial
 energy distribution, hard splittings and soft ones alike, instead of counting
-only what clears a threshold. The colour-flow information $n_{\mathrm{SD}}$
-carries in discrete form is in $\Psi(r)$ too, in continuous form. And because
-$\Psi(r)$ has no internal cutoff, it is less exposed to the underlying event and
-the proton remnant in the low-$p_T$ regime that EIC photoproduction lives in.
+only what clears a threshold. At the low jet transverse energies of EIC
+photoproduction few emissions clear such a threshold, so the counting
+observables use a smaller part of the jet.
 
 Taken together, this is why we would put $\Psi(r=0.3)$ forward as the headline
 discriminant for the first round of EIC jet-substructure measurements: it keeps
