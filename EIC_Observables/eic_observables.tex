@@ -64,7 +64,7 @@
 \begin{abstract}
 \centering \textbf{Abstract}
 \begin{justify}
-We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: combined over pseudorapidity $n_{\mathrm{SD}}$ has the larger ROC area, but binned in pseudorapidity $n_{\mathrm{subjets}}$ has the larger area in every bin. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore tightens as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
+We compare three jet-substructure quark/gluon discriminants in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: combined over pseudorapidity $n_{\mathrm{SD}}$ has the larger ROC area, but binned in pseudorapidity $n_{\mathrm{subjets}}$ has the larger area in every bin. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore increases as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
 \end{justify}
 \end{abstract}
 
@@ -120,7 +120,7 @@ $n_{\mathrm{subjets}}$ and $n_{\mathrm{SD}}$, compare with each other and with
 a continuous observable like $\Psi(r)$ at the low jet transverse energies of
 the EIC.
 
-We find two main results. First, when all jets in the analysis window are
+We find two main results. First, when all selected jets are
 combined, the integrated jet shape gives the best discrimination at every energy,
 followed by $n_{\mathrm{SD}}$ and then $n_{\mathrm{subjets}}$. Second, the
 order of the two counting observables depends on whether the jets are binned
@@ -135,14 +135,15 @@ the jet, while the two counting observables count only the emissions above a
 threshold. We end with a discussion of what these results mean for a first EIC
 measurement.
 
-The paper is laid out as follows. Section~\ref{sec:generation} covers the event
-generation and jet reconstruction, pointing to our earlier
-paper~\cite{Singh:2026photo} for the details. Section~\ref{sec:observables}
-defines the three observables. Section~\ref{sec:roc} sets out how the ROC curves
-are built and what we measure from them. Section~\ref{sec:results} gives the
-results: per sample, across energies, and as a function of the pseudorapidity
-binning. Section~\ref{sec:discussion} interprets them and draws out what they
-mean for the EIC. Section~\ref{sec:conclusion} concludes.
+The paper is organised as follows. Section~\ref{sec:generation} describes the
+event generation and jet reconstruction, which follow our earlier
+paper~\cite{Singh:2026photo}. Section~\ref{sec:observables} defines the three
+observables. Section~\ref{sec:roc} describes the construction of the ROC
+curves and the quantities derived from them. Section~\ref{sec:results}
+presents the results as a function of the centre-of-mass energy and of the
+pseudorapidity binning. Section~\ref{sec:discussion} discusses the results and
+their implications for EIC measurements. Section~\ref{sec:conclusion} gives
+the conclusions.
 
 \section{Event generation and jet reconstruction}\label{sec:generation}
 
@@ -209,8 +210,8 @@ identify the type of an individual jet, so these events are not used.
 
 We build jets with \textsc{FastJet}~3~\cite{Cacciari_2012} using
 anti-$k_T$~\cite{Cacciari:2008gp} at $R = 1.0$, as done in the companion
-paper~\cite{Singh:2026photo}. A final-state particle joins the
-clustering if $p_T > 0.1$~GeV and $|\eta| < 5$. We keep events with exactly two
+paper~\cite{Singh:2026photo}. Final-state particles with
+$p_T > 0.1$~GeV and $|\eta| < 5$ are used in the clustering. We keep events with exactly two
 jets in $-4 < \eta < 4$, the leading jet above $E_T = 10$~GeV and the subleading
 one above $7$~GeV. Requiring exactly two jets removes events with additional
 hard radiation.
@@ -240,7 +241,7 @@ to the samples or the reconstruction.
 
 \subsection{Integrated jet shape $\Psi(r)$}
 
-The integrated jet shape is the average fraction of a jet's transverse energy
+The integrated jet shape is the fraction of a jet's transverse energy
 that falls inside a cone of radius $r$ around the jet axis,
 \begin{equation}
 \Psi(r) \;=\; \frac{1}{E_T^{\mathrm{jet}}}
@@ -427,7 +428,7 @@ centre-of-mass energies. Signal is jets from GG events, background is jets from 
 events. The vertical axis is the fraction of gluon jets a cut keeps; the
 horizontal axis is the fraction of quark jets that pass the same cut. All three
 observables are evaluated on identical jets (anti-$k_T$,
-$R = 1.0$, exclusive two-jet, $E_T > 10$~GeV). The dotted diagonal is the
+$R = 1.0$, exactly two jets, $E_T > 10$ and $7$~GeV, $-1 \le \eta < 2$). The dotted diagonal is the
 no-discrimination limit. Legend entries give the area under each curve.}
 \label{fig:roc_panels}
 \end{figure*}
@@ -449,8 +450,8 @@ $\sqrt{s}$ [GeV] & $\Psi(r=0.3)$ & $n_{\mathrm{SD}}$ & $n_{\mathrm{subjets}}$ \\
 \end{table}
 
 Figure~\ref{fig:auc_vs_energy} shows the AUC of the three observables as a
-function of $\sqrt{s}$. All three are close to flat. Between 64 and 300~GeV
-the AUC of the integrated jet shape changes only by $0.026$, that of the
+function of $\sqrt{s}$. All three are close to flat. Over the four energies
+the AUC of the integrated jet shape varies only by $0.026$, that of the
 iterated soft-drop multiplicity by $0.028$, and that of the subjet multiplicity
 by $0.014$. The three observables do not depend strongly on the centre-of-mass
 energy when the pseudorapidity window is held fixed.
@@ -460,7 +461,7 @@ $-4 < \eta < 4$, the AUC of the subjet multiplicity appears to decrease
 considerably with energy, from $0.652$ at 64~GeV to $0.526$ at 300~GeV.
 Higher $\sqrt{s}$ pushes a
 larger fraction of the sample into the forward region, and
-Sec.~\ref{sec:etabins} shows that the forward region is where the
+Sec.~\ref{sec:scale} shows that the forward region is where the
 discrimination of $n_{\mathrm{subjets}}$ is weakest. Restricting all four samples to the same
 $-1 \le \eta < 2$ removes the apparent trend entirely.
 
@@ -475,9 +476,9 @@ in AUC between 64 and 300~GeV.}
 \end{figure}
 
 Inclusively, $n_{\mathrm{SD}}$ has a larger AUC than $n_{\mathrm{subjets}}$
-at every energy except the lowest: the differences
-are $0.001$,
-$0.034$, $0.028$ and $0.033$ at 64, 105, 141 and 300~GeV. The next two sections
+at all four energies. The differences are $0.001$, $0.034$, $0.028$ and $0.033$
+at 64, 105, 141 and 300~GeV, so at the lowest energy the two are equal within
+the precision quoted. The next two sections
 show that this ordering does not survive binning in pseudorapidity, and
 explain why.
 
@@ -500,7 +501,7 @@ momentum cancels from both sides of Eq.~(\ref{eq:ycond}) and what remains is
 z\,\Delta R \;>\; \sqrt{y_{\mathrm{cut}}}\,\cosh\eta .
 \label{eq:zeff}
 \end{equation}
-So $n_{\mathrm{subjets}}$ has neither an absolute momentum threshold nor a
+Therefore $n_{\mathrm{subjets}}$ has neither an absolute momentum threshold nor a
 scale-invariant threshold. It has an effective momentum-fraction threshold that grows
 as $\cosh\eta$. With $y_{\mathrm{cut}} = 5\times10^{-4}$ and taking
 $\Delta R \sim R$, the effective cut runs from $z_{\mathrm{eff}} \simeq 0.022$
@@ -597,8 +598,8 @@ where the sample has too few jets there.}
 \end{figure*}
 
 As a result, the ordering of the two counting observables is reversed.
-Inclusively $n_{\mathrm{SD}}$ has the larger AUC at three of the four
-energies, by about $0.03$. In each of the fourteen $\eta$ bins with sufficient
+Inclusively $n_{\mathrm{SD}}$ has the larger AUC, by about $0.03$ at three
+of the four energies. In each of the fourteen $\eta$ bins with sufficient
 statistics, $n_{\mathrm{subjets}}$ has the larger AUC, by between $0.027$ and
 $0.072$. Which of the two counting observables performs better therefore
 depends on whether the measurement is made inclusively or in bins of
