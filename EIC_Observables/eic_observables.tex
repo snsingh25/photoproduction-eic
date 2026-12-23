@@ -64,7 +64,7 @@
 \begin{abstract}
 \centering \textbf{Abstract}
 \begin{justify}
-We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: pooled over pseudorapidity $n_{\mathrm{SD}}$ has the larger ROC area, but binned in pseudorapidity $n_{\mathrm{subjets}}$ has the larger area in every bin. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore tightens as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
+We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduction --- the integrated jet shape $\Psi(r=0.3)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on identical anti-$k_T$ jets from PYTHIA~8 events at $\sqrt{s} = 64$--$300$~GeV, spanning the EIC energies and a HERA reference. The integrated jet shape separates gluon from quark jets best at every energy, with ROC areas of $0.75$--$0.77$ against $0.66$--$0.68$ for $n_{\mathrm{SD}}$ and $0.64$--$0.66$ for $n_{\mathrm{subjets}}$. The ranking of the two counting observables is not fixed: combined over pseudorapidity $n_{\mathrm{SD}}$ has the larger ROC area, but binned in pseudorapidity $n_{\mathrm{subjets}}$ has the larger area in every bin. We trace this to the resolution scale of $n_{\mathrm{subjets}}$, which is set by the jet energy rather than its transverse momentum and therefore tightens as $\cosh\eta$. Carrying no tagging parameter beyond the choice of $r$, and directly comparable to archival HERA data, the integrated jet shape is well matched to first-generation EIC measurements.
 \end{justify}
 \end{abstract}
 
@@ -74,15 +74,15 @@ We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduc
 
 \section{Introduction}\label{sec:intro}
 
-Telling a quark jet from a gluon jet is one of the oldest problems in jet
+The identification of quark and gluon jets is a long-standing problem in jet
 substructure~\cite{Gallicchio_2013,gras2017systematics}. At leading logarithmic
 accuracy the two radiate in proportion to the colour charge of the parton that
-made them, and the ratio $C_A / C_F = 2.25$ sets how far apart they can
-be~\cite{Ellis:1991qcd,PDG_QCD}. Any observable built from the energy and
+made them, so a gluon jet radiates more than a quark jet of the same
+energy~\cite{Ellis:1991qcd,PDG_QCD}. Any observable built from the energy and
 angles inside a jet picks up part of that difference, which is why many such observables have
 been proposed. The list runs from the jet shapes and subjet multiplicities
 measured at LEP and
-HERA~\cite{opal1993study,aleph2000measurements,zeus1998measurement,Chekanov_2008},
+HERA~\cite{opal1993study,aleph2000measurements,zeus1998measurement,Chekanov2004-te},
 through grooming observables such as the iterated soft-drop
 multiplicity~\cite{Frye:2017yrw,Larkoski:2014wba} and
 angularities~\cite{Larkoski:2014gra}, to deep networks that read the jet
@@ -106,7 +106,7 @@ defended without a calibration to lean on.
 This paper builds directly on our earlier study of quark and gluon jets in
 photoproduction at the EIC~\cite{Singh:2026photo}. That work set up the dijet
 samples used here and separated quark- from gluon-enriched jets with the
-integrated jet shape $\Psi(r)$, cutting on it to label jets thin or thick. The
+integrated jet shape $\Psi(r)$, cutting on it to label jets as thin or thick. The
 choice of $\Psi(r)$ was made so the results could be compared directly with the
 published HERA-ZEUS measurements, which is a sound reason, but it was never
 weighed against the alternatives at EIC energies. Closing that gap is the point
@@ -115,26 +115,21 @@ of this paper.
 We therefore compare three substructure observables --- the integrated jet shape
 $\Psi(r)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and
 the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on the same jets,
-reconstructed the same way, at four centre-of-mass energies covering HERA and
-the three EIC energies.
-
-There is a second reason to do this. At leading logarithmic accuracy the ratio of the mean $n_{\mathrm{SD}}$ in
-gluon and quark jets tends to $C_A / C_F$~\cite{Frye:2017yrw}, which makes it a
-natural candidate for quark/gluon discrimination. Whether that holds in the
-soft, low-$E_T$ EIC regime, and how either counting observable does against a
-continuous one like $\Psi(r)$, is what we set out to measure.
+reconstructed in the same way, at four centre-of-mass energies covering HERA and
+the three EIC energies. We ask how the two counting observables,
+$n_{\mathrm{subjets}}$ and $n_{\mathrm{SD}}$, compare with each other and with
+a continuous observable like $\Psi(r)$ at the low jet transverse energies of
+the EIC.
 
 We find two main results. First, when all jets in the analysis window are
-pooled, the integrated jet shape gives the best discrimination at every energy,
+combined, the integrated jet shape gives the best discrimination at every energy,
 followed by $n_{\mathrm{SD}}$ and then $n_{\mathrm{subjets}}$. Second, the
 order of the two counting observables depends on how the jets are grouped:
 inclusively $n_{\mathrm{SD}}$ performs better, but when the jets are divided
 into pseudorapidity bins $n_{\mathrm{subjets}}$ performs better in every bin.
 We show that this happens because the resolution scale of
 $n_{\mathrm{subjets}}$ is set by the jet energy, not by its transverse
-momentum, and therefore changes with the jet pseudorapidity as $\cosh\eta$. We
-also find that the ratio of the mean $n_{\mathrm{SD}}$ in gluon and quark jets
-is $1.27$ at $\sqrt{s} = 300$~GeV, well below $C_A / C_F$. We attribute the
+momentum, and therefore changes with the jet pseudorapidity as $\cosh\eta$. We attribute the
 better performance of $\Psi(r)$ to the fact that it uses all constituents of
 the jet, while the two counting observables count only the emissions above a
 threshold. We end with a discussion of what these results mean for a first EIC
@@ -170,10 +165,10 @@ selection described below.
 
 \begin{table}[htbp]
 \caption{Beam configurations and dijet yields inside the analysis window
-$-1 \le \eta < 2$. All three columns count jets, not events. The mixed
-quark--gluon sample $N_{\mathrm{GQ}}$ is listed for completeness only: it holds
-one jet of each flavour per event, so its jets carry no class label and it
-takes no part in the comparison.}
+$-1 \le \eta < 2$. All three columns count jets, not events. The number of
+jets in GQ events, $N_{\mathrm{GQ}}$, is given for completeness. These jets
+are not used in the comparison, because the event label does not identify
+which of the two jets is the quark jet and which is the gluon jet.}
 \label{tab:samples}
 \begin{ruledtabular}
 \begin{tabular}{ccccccc}
@@ -200,9 +195,9 @@ GQ. The process codes for each label are given in Table~\ref{tab:codes}.
 \begin{tabular}{lll}
 Label & Resolved photon & Direct photon \\
 \colrule
-QQ & 112, 114, 116, 121--124 & 271--273, 281--283 \\
+QQ & 112, 114, 116, 121--124 & 271--273 \\
 GG & 111, 115 & --- \\
-GQ & 113 & 274, 284 \\
+GQ & 113 & 274 \\
 \end{tabular}
 \end{ruledtabular}
 \end{table}
@@ -225,13 +220,17 @@ hard radiation.
 %four pseudorapidity bins used throughout, so the inclusive and the binned
 %numbers are always drawn from the same jets and the per-bin counts sum exactly
 %to the inclusive ones. 
-Section~\ref{sec:etabins} shows why the restriction
-matters: the behaviour of $n_{\mathrm{subjets}}$ changes sharply in the forward
-region, and mixing that region into an ``inclusive'' number conflates two
-different effects.
+Jets are reconstructed over $-4 < \eta < 4$, but all results in this paper
+use only jets with $-1 \le \eta < 2$. We refer to this range as the analysis
+window. It is the union of the four pseudorapidity bins used in
+Sec.~\ref{sec:etabins}, so the inclusive and the binned results are obtained
+from the same jets. Jets with $\eta \ge 2$ are excluded because the behaviour
+of $n_{\mathrm{subjets}}$ changes strongly in the forward region, as shown in
+Sec.~\ref{sec:scale}.
 
-All three observables are computed on the same jets, with the same jet
-definition, selection cuts and $E_T$ thresholds at all four energies. Each jet
+For every selected jet, all three observables are computed from the same set
+of constituents. The jet definition, the selection cuts and the $E_T$
+thresholds are identical at all four energies. Each jet
 therefore has a matched triplet
 $(\Psi(0.3),\,n_{\mathrm{SD}},\,n_{\mathrm{subjets}})$, and any difference
 in performance between the three is due to the observables themselves and not
@@ -253,7 +252,7 @@ of constituent $i$ from the jet axis and $\Theta$ is the step function. By
 construction $\Psi(r = R) = 1$. We use $r = 0.3$ as the working point for the
 gluon-jet classification, as in the companion
 analysis~\cite{Singh:2026photo} and in the ZEUS
-measurements~\cite{zeus1998measurement,Chekanov_2008,chekanov2008three}.
+measurements~\cite{zeus1998measurement,Chekanov2004-te}.
 
 Quark jets are more collimated than gluon jets of the same $E_T$, so on average
 a quark jet has a larger $\Psi(0.3)$ than a gluon jet. The two multiplicities
@@ -273,21 +272,23 @@ the only parameter is the radius $r$.
 
 The subjet multiplicity is obtained by reclustering the constituents of each
 anti-$k_T$ jet with the longitudinally-invariant $k_T$
-algorithm~\cite{Catani:1993hr} at the same $R = 1$, as in the HERA
-measurements of jet substructure~\cite{Chekanov2004-te}. The distance between
+algorithm~\cite{Catani:1993hr} at the same $R = 1$, as in our earlier
+paper~\cite{Singh:2026photo}. The distance between
 two objects $i$ and $j$ is
 $d_{ij} = \min(p_{T,i}^2, p_{T,j}^2)\,\Delta R_{ij}^2/R^2$. Pairs are merged
 in order of increasing $d_{ij}$ until every remaining pair satisfies
 $d_{ij} > y_{\mathrm{cut}}\,Q^2$. The objects that remain at this point are
-the subjets, and $n_{\mathrm{subjets}}$ is their number. We take
+the subjets, and counting them gives the subjet multiplicity
+$n_{\mathrm{subjets}}$. We take
 $y_{\mathrm{cut}} = 5\times10^{-4}$, a value used in the HERA
 measurements~\cite{Chekanov2004-te}.
 
-The resolution scale $y_{\mathrm{cut}}\,Q^2$ is not a fixed fraction of the jet
-transverse momentum. In the implementation used here, $Q$ is the sum of the
-constituent energies, so the scale is set by the jet energy and depends on the
-jet pseudorapidity. Section~\ref{sec:scale} derives the resulting threshold and
-Sec.~\ref{sec:etabins} shows its effect on the discrimination.
+The quantity $Q$ in this condition is the sum of the energies of the jet
+constituents, which is close to the jet energy. The threshold
+$y_{\mathrm{cut}}\,Q^2$ therefore increases with the jet energy. Two jets with
+the same transverse momentum but different pseudorapidities have different
+energies, and so they have different thresholds. The consequences of this are
+discussed in Secs.~\ref{sec:scale} and~\ref{sec:etabins}.
 
 \subsection{Iterated soft-drop multiplicity}
 
@@ -303,10 +304,14 @@ n_{\mathrm{SD}}(z_{\mathrm{cut}},\beta) \;=\;
 where a splitting into prongs $(p_1, p_2)$ with $p_{T,1} \ge p_{T,2}$ has
 \begin{equation}
 z_i \;=\; \frac{p_{T,2}}{p_{T,1} + p_{T,2}}, \qquad
-\Delta R_i \;=\; \Delta R(p_1, p_2).
+\Delta R_i \;=\; \Delta R(p_1, p_2),
 \end{equation}
-We recluster the constituents with the Cambridge/Aachen
-algorithm~\cite{Dokshitzer:1997in,Wobisch:1998wt} at $R_0 = R$. C/A clusters
+and $\Delta R(p_1, p_2)$ is the distance between the two prongs in the
+$(\eta, \phi)$ plane. The jets themselves are the anti-$k_T$ jets of
+Sec.~\ref{sec:generation}. To define the splittings inside a jet, we recluster
+the constituents of each anti-$k_T$ jet with a different algorithm, the
+Cambridge/Aachen (C/A)
+algorithm~\cite{Dokshitzer:1997in,Wobisch:1998wt}, at $R_0 = R$. C/A clusters
 purely by angle, so undoing it gives an angle-ordered sequence of splittings,
 the same ordering as in a coherent QCD shower. The clustering tree is then
 declustered from the root, following the harder prong at each step, and
@@ -317,20 +322,11 @@ that passes; the condition is applied iteratively along the whole primary
 branch.
 
 We use $z_{\mathrm{cut}} = 0.1$ and $\beta = 0$, so the cut is simply $z > 0.1$
-regardless of angle. This is the modified mass-drop condition of
-Ref.~\cite{Dasgupta:2013ihk}, applied at every splitting of the primary branch. At leading logarithmic
-accuracy the emission density along the primary branch is proportional to the
-colour Casimir of the initiating parton, which gives
-\begin{equation}
-\frac{\langle n_{\mathrm{SD}}\rangle_{\mathrm{gluon}}}
-     {\langle n_{\mathrm{SD}}\rangle_{\mathrm{quark}}}
-\;\longrightarrow\; \frac{C_A}{C_F} \;=\; 2.25
-\label{eq:casimir}
-\end{equation}
-in the asymptotic limit.
+regardless of angle. This is the modified mass-drop
+condition~\cite{Dasgupta:2013ihk}, applied at every splitting of the primary branch.
 
-The cut is on the dimensionless momentum fraction $z$, with a threshold that
-is the same for every jet. At $\beta = 0$, $n_{\mathrm{SD}}$ is therefore
+The soft-drop condition of Eq.~(\ref{eq:nsd}) is a cut on the dimensionless
+momentum fraction $z$, with a threshold that is the same for every jet. At $\beta = 0$, $n_{\mathrm{SD}}$ is therefore
 insensitive to the jet momentum scale and to the jet pseudorapidity. This is the
 main difference from $n_{\mathrm{subjets}}$, and it accounts for most of the
 difference in behaviour between the two counting observables in
@@ -338,10 +334,12 @@ Sec.~\ref{sec:results}.
 
 \section{ROC construction and figures of merit}\label{sec:roc}
 
-For a discriminant $X$ with the convention that gluon jets have the larger
-value, we take jets from GG events as signal and jets from QQ events as
-background. A cut at threshold $c$ selects every jet with $X \ge c$. The
-fraction of each class that passes the cut is
+The ROC curve measures how well an observable $X$ separates gluon jets from
+quark jets. Jets from GG events are taken as the signal and jets from QQ events
+as the background. All three observables are defined so that gluon jets have,
+on average, the larger value of $X$. We choose a threshold $c$ and select the
+jets with $X \ge c$. The fractions of GG jets and of QQ jets that are selected
+are
 \begin{equation}
 \varepsilon_{\mathrm{GG}}(c) = \Pr(X \ge c \mid \mathrm{GG}), \qquad
 \bar{\varepsilon}_{\mathrm{QQ}}(c) = \Pr(X \ge c \mid \mathrm{QQ}).
@@ -352,13 +350,16 @@ $\bar{\varepsilon}_{\mathrm{QQ}}$ is the \emph{quark-jet mistag rate}, the
 fraction of background jets that pass the same cut. The bar marks it as a
 background quantity. A good discriminant has a large
 $\varepsilon_{\mathrm{GG}}$ at a small $\bar{\varepsilon}_{\mathrm{QQ}}$.
-Both decrease as $c$ is raised, and the ROC curve shows the trade-off between
-them: it is the set of points
+Raising $c$ gives a purer sample of gluon jets, but both
+$\varepsilon_{\mathrm{GG}}$ and $\bar{\varepsilon}_{\mathrm{QQ}}$ decrease. The
+ROC curve shows this trade-off: it is the set of points
 $\bigl(\bar{\varepsilon}_{\mathrm{QQ}}(c), \varepsilon_{\mathrm{GG}}(c)\bigr)$
 obtained as $c$ is varied over the range of $X$. For the two counting
 observables $c$ takes integer values, so the curve is piecewise linear with one
-node per integer threshold; for $\Psi(0.3)$ $c$ is varied over 400 equally
-spaced values. The area under the curve,
+node per integer threshold; for $\Psi(0.3)$, which is continuous, $c$ is varied over 400 equally
+spaced values between the smallest and the largest $\Psi(0.3)$ in the sample.
+The efficiencies are computed from the unbinned values of the observables. The
+area under the curve,
 \begin{equation}
 \mathrm{AUC} \;=\; \int_0^1 \varepsilon_{\mathrm{GG}}\,
 \mathrm{d}\bar{\varepsilon}_{\mathrm{QQ}},
@@ -374,43 +375,49 @@ Alongside the AUC we quote the mean separation
      {\sqrt{\sigma^2_{\mathrm{QQ}} + \sigma^2_{\mathrm{GG}}}},
 \label{eq:sep}
 \end{equation}
-which depends only on the difference of the class means relative to their
+where $X$ is any one of the three observables, and
+$\langle X\rangle$ and $\sigma^2$ are the mean and the variance of its
+distribution for the jets of the given class. $\mathcal{S}$ depends only on the difference of the class means relative to their
 widths, while the AUC is also sensitive to the shapes of the distributions. The
-two are complementary: a small $\mathcal{S}$ together with a large per-bin AUC
-indicates that the distributions are broadened by a source that carries no
-class information.
+two are complementary. If $\mathcal{S}$ is small for the combined sample but
+the AUC in each pseudorapidity bin is large, the distributions of the combined
+sample are broadened by an effect that is the same for quark and gluon jets,
+such as a dependence of the observable on the jet pseudorapidity. Such an
+effect increases the widths without changing the difference between the two
+classes.
 
 The ROC curve extends the fixed-cut analysis of the companion
-paper~\cite{Singh:2026photo}. There, a jet is called thin if
+paper~\cite{Singh:2026photo}. There, a jet was called thin if
 $\Psi(0.3) > 0.8$ and thick if
-$\Psi(0.3) < 0.6$, and the purity of the resulting samples is quoted. This
-corresponds to a single working point. The ROC curve covers all working points,
-and the purity at any of them follows directly: for starting populations $N_{\mathrm{QQ}}$,
-$N_{\mathrm{GG}}$ and $N_{\mathrm{GQ}}$,
+$\Psi(0.3) < 0.6$, and the purity of the resulting samples was quoted. This
+corresponds to a single working point, that is, a single value of the
+threshold $c$. The ROC curve, however, covers all working points, and the
+purity at any of them follows directly. For samples containing
+$N_{\mathrm{QQ}}$, $N_{\mathrm{GG}}$ and $N_{\mathrm{GQ}}$ jets,
 \begin{equation}
 \mathrm{Purity}_{\mathrm{GG}} =
 \frac{N_{\mathrm{GG}}\,\varepsilon_{\mathrm{GG}}}
      {N_{\mathrm{QQ}}\bar{\varepsilon}_{\mathrm{QQ}}
     + N_{\mathrm{GG}}\varepsilon_{\mathrm{GG}}
-    + N_{\mathrm{GQ}}\varepsilon_{\mathrm{GQ}}}.
+    + N_{\mathrm{GQ}}\varepsilon_{\mathrm{GQ}}},
 \end{equation}
+where $\varepsilon_{\mathrm{GQ}}$ is the fraction of jets from GQ events that
+pass the cut.
 Every efficiency and purity quoted here is an ensemble-level number: it is a
 fraction within a population of classified jets, not a calibrated probability
 for any individual jet.
 
 \section{Results}\label{sec:results}
 
-\subsection{Discriminant ordering}
-
 Figure~\ref{fig:roc_panels} shows the ROC curves for the three observables at each
 of the four centre-of-mass energies. The ordering
 \begin{equation}
 \Psi(r=0.3) \;>\; n_{\mathrm{SD}} \;>\; n_{\mathrm{subjets}}
 \end{equation}
-holds in every sample. The integrated jet shape reaches AUC values between
-$0.746$ and $0.772$, the iterated soft-drop multiplicity between $0.656$ and
-$0.684$, and the subjet multiplicity between $0.641$ and $0.655$.
-Table~\ref{tab:auc} gives the numbers.
+holds at all centre-of-mass energies. The integrated jet shape reaches AUC
+values between $0.746$ and $0.772$, the iterated soft-drop multiplicity between
+$0.656$ and $0.684$, and the subjet multiplicity between $0.641$ and $0.655$ at
+the different centre-of-mass energies, as shown in Table~\ref{tab:auc}.
 
 \begin{figure*}[t]
 \centering
@@ -441,18 +448,17 @@ $\sqrt{s}$ [GeV] & $\Psi(r=0.3)$ & $n_{\mathrm{SD}}$ & $n_{\mathrm{subjets}}$ \\
 \end{ruledtabular}
 \end{table}
 
-\subsection{Trend with centre-of-mass energy}
+Figure~\ref{fig:auc_vs_energy} shows the AUC of the three observables as a
+function of $\sqrt{s}$. All three are close to flat. Between 64 and 300~GeV
+the AUC of the integrated jet shape changes only by $0.026$, that of the
+iterated soft-drop multiplicity by $0.028$, and that of the subjet multiplicity
+by $0.014$. The three observables do not depend strongly on the centre-of-mass
+energy when the pseudorapidity window is held fixed.
 
-Figure~\ref{fig:auc_vs_energy} shows the same information against $\sqrt{s}$.
-All three observables are close to flat. Between 64 and 300~GeV the integrated
-jet shape moves by $0.026$ in AUC, the iterated soft-drop multiplicity by
-$0.028$, and the subjet multiplicity by $0.014$. None of them depends strongly
-on the centre-of-mass energy once the pseudorapidity window is held fixed.
-
-This is worth stating explicitly because it is easy to conclude otherwise.
-Quoted over the full reconstruction acceptance $-4 < \eta < 4$, the subjet
-multiplicity appears to collapse with energy, from $0.652$ at 64~GeV to $0.526$
-at 300~GeV. That trend is not an energy effect. Higher $\sqrt{s}$ pushes a
+This holds only for a fixed window. Over the full reconstruction acceptance
+$-4 < \eta < 4$, the AUC of the subjet multiplicity appears to decrease
+considerably with energy, from $0.652$ at 64~GeV to $0.526$ at 300~GeV.
+Higher $\sqrt{s}$ pushes a
 larger fraction of the sample into the forward region, and
 Sec.~\ref{sec:etabins} shows that the forward region is precisely where
 $n_{\mathrm{subjets}}$ fails. Restricting all four samples to the same
@@ -469,17 +475,18 @@ in AUC between 64 and 300~GeV.}
 \end{figure}
 
 Inclusively, $n_{\mathrm{SD}}$ has a larger AUC than $n_{\mathrm{subjets}}$
-at every energy above the lowest, by a roughly constant $0.03$: the differences
+at every energy except the lowest: the differences
 are $0.001$,
 $0.034$, $0.028$ and $0.033$ at 64, 105, 141 and 300~GeV. The next two sections
-show that this ordering does not survive binning, and explain why.
+show that this ordering does not survive binning in pseudorapidity, and
+explain why.
 
 \subsection{The resolution scale of $n_{\mathrm{subjets}}$}\label{sec:scale}
 
-The exclusive $k_T$ multiplicity is usually described as counting emissions
-above a fixed momentum scale. In the standard implementation it does not. The
-$y_{\mathrm{cut}}$ condition is normalised to $Q^2$, the squared sum of
-constituent \emph{energies}, so a pair is resolved when
+The exclusive $k_T$ subjet multiplicity is usually described as counting
+objects above a fixed momentum scale. However, the standard implementation
+does not do this, as the $y_{\mathrm{cut}}$ condition is normalised to $Q^2$,
+the squared sum of constituent \emph{energies}. A pair is resolved when
 \begin{equation}
 \min(p_{T,i},\,p_{T,j})\;\Delta R_{ij}
 \;>\;
@@ -494,139 +501,158 @@ z\,\Delta R \;>\; \sqrt{y_{\mathrm{cut}}}\,\cosh\eta .
 \label{eq:zeff}
 \end{equation}
 So $n_{\mathrm{subjets}}$ has neither an absolute momentum threshold nor a
-scale-invariant one. It has an effective momentum-fraction threshold that grows
+scale-invariant threshold. It has an effective momentum-fraction threshold that grows
 as $\cosh\eta$. With $y_{\mathrm{cut}} = 5\times10^{-4}$ and taking
 $\Delta R \sim R$, the effective cut runs from $z_{\mathrm{eff}} \simeq 0.022$
 at $\eta = 0$ to $0.053$ at $\eta = 1.5$ and $0.137$ at $\eta = 2.5$.
 $n_{\mathrm{SD}}$, by contrast, cuts at $z > z_{\mathrm{cut}} = 0.1$ everywhere.
 
 Equation~(\ref{eq:zeff}) leads to a testable prediction. Counting observables
-accumulate emissions logarithmically, $\langle n\rangle \propto C_R\ln(1/z)$, so
+accumulate emissions logarithmically, $\langle n\rangle \propto \ln(1/z)$, so
 $\langle n_{\mathrm{subjets}}\rangle$ should fall linearly in $\ln\cosh\eta$ at
-fixed $p_T$. Measured on HERA-300 quark jets with $11 < p_T < 16$~GeV, it does:
-a linear fit gives
+fixed $p_T$. Measured on quark jets with $11 < p_T < 16$~GeV in the HERA sample,
+$\langle n_{\mathrm{subjets}}\rangle$ shows a linear decrease: a linear fit
+gives
 $\langle n_{\mathrm{subjets}}\rangle = 4.35 - 1.53\,\ln\cosh\eta$ with
 $r^2 = 0.991$, while $\langle n_{\mathrm{SD}}\rangle$ stays between $3.42$ and
 $3.48$ over the same range. Binned in jet energy rather than $\eta$,
 $\langle n_{\mathrm{subjets}}\rangle$ falls from $4.23$ at $E = 10$--$20$~GeV to
 $1.50$ at $70$--$120$~GeV, while $\langle n_{\mathrm{SD}}\rangle$ holds at
-$3.43$--$3.50$. Energy, not transverse momentum, is what the observable
-responds to.
+$3.43$--$3.50$. It is observed that $n_{\mathrm{subjets}}$ responds to
+the jet energy and not to the jet transverse momentum.
 
-Figure~\ref{fig:dist_comparison} shows the effect without any fitting. The top
-row is $n_{\mathrm{subjets}}$ in a backward bin, a forward bin, and the two
-pooled together; the bottom row is $n_{\mathrm{SD}}$ for the same jets. Going
-from the backward bin to the forward one, the whole $n_{\mathrm{subjets}}$
-distribution slides to lower values --- both classes together, by roughly two
-units --- because the threshold of Eq.~(\ref{eq:zeff}) has tightened. The
-$n_{\mathrm{SD}}$ panels below are indistinguishable from one another.
+Figure~\ref{fig:dist_comparison} shows the effect directly. The top row shows
+$n_{\mathrm{subjets}}$ in a backward bin ($-1 \le \eta < 0$), in a forward bin
+($1.5 \le \eta < 2$), and for all jets in the analysis window
+($-1 \le \eta < 2$) combined. The bottom row shows $n_{\mathrm{SD}}$ in the
+same pseudorapidity regions. Going from the backward bin to the forward bin,
+the $n_{\mathrm{subjets}}$ distributions of both quark and gluon jets move to
+lower values by roughly two units, because the threshold of
+Eq.~(\ref{eq:zeff}) has increased. The $n_{\mathrm{SD}}$ distributions in the
+different pseudorapidity regions are nearly identical.
 
-The pooled column is what that costs. Stacking two differently-shifted pairs
-leaves a broader, flatter $n_{\mathrm{subjets}}$ distribution in which the two
-classes overlap more than they do in either bin separately: the QQ--GG
-separation in means falls to $0.754$, smaller than the $1.100$ and $0.821$ of
-the bins that went into it. The $n_{\mathrm{SD}}$ pooled panel, having nothing
-to smear, looks like its own per-bin panels.
+The combined distributions show the consequence. Adding distributions that are
+shifted with respect to each other gives a broader $n_{\mathrm{subjets}}$
+distribution, in which quark and gluon jets overlap more than in either bin
+separately: the difference between the GG and QQ means is $0.754$, smaller than
+the $1.100$ and $0.821$ in the backward and forward bins. The combined
+$n_{\mathrm{SD}}$ distribution is similar to the distributions in the
+individual bins.
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.92\textwidth]{figures/fig_dist_comparison.pdf}
 \caption{Normalised distributions of $n_{\mathrm{subjets}}$ (top) and
 $n_{\mathrm{SD}}$ (bottom) for quark jets (QQ) and gluon jets (GG) at
-$\sqrt{s} = 300$~GeV, in a backward bin, a forward bin, and the two pooled.
+$\sqrt{s} = 300$~GeV, in a backward bin, in a forward bin, and for all jets
+in the analysis window combined.
 Dashed vertical lines mark the class means. $n_{\mathrm{subjets}}$ shifts
-bodily between the bins because its effective threshold grows as $\cosh\eta$;
+between the bins because its effective threshold grows as $\cosh\eta$;
 $n_{\mathrm{SD}}$, cut on a dimensionless momentum fraction, does not move.
-Pooling the bins therefore degrades $n_{\mathrm{subjets}}$ and leaves
+Combining the bins therefore degrades $n_{\mathrm{subjets}}$ and leaves
 $n_{\mathrm{SD}}$ untouched.}
 \label{fig:dist_comparison}
 \end{figure*}
 
 This also indicates which of the two counting observables carries more
-information. Where $z_{\mathrm{eff}} \ll z_{\mathrm{cut}}$, that is in the
-central region, $n_{\mathrm{subjets}}$ resolves emissions roughly five times
-softer than $n_{\mathrm{SD}}$ and so samples a larger slice of the
-Casimir-weighted radiation pattern. It is the better counter there. Its
-weakness is not the counting but the moving threshold: pooled over a range of
-$\eta$, the same observable is effectively a different measurement in each
-part of the range.
+information. In the central region, where
+$z_{\mathrm{eff}} \ll z_{\mathrm{cut}}$, $n_{\mathrm{subjets}}$ resolves
+emissions roughly five times softer than $n_{\mathrm{SD}}$ and hence is
+sensitive to more of the radiation in the jet. In a narrow pseudorapidity
+range it therefore separates quark and gluon jets better than
+$n_{\mathrm{SD}}$. Its limitation is that the threshold changes with
+pseudorapidity. When jets from a wide range of $\eta$ are combined, jets at
+different $\eta$ are counted with different thresholds, and the discrimination
+is reduced.
 
 \subsection{Pseudorapidity binning}\label{sec:etabins}
 
-Jets are binned individually here, by their own $\eta$. The two jets of a dijet
-event go to whichever bins they each point into, and need not land in the same
-one; with a mean separation of about $1.2$ in $\eta$, usually they do not.
+The jets are assigned to pseudorapidity bins individually, according to the
+$\eta$ of each jet. The two jets of a dijet event are therefore not required to
+be in the same bin. Their mean separation in $\eta$ is about $1.2$, so in most
+events they are in different bins.
 
-If Eq.~(\ref{eq:zeff}) is the explanation, then binning in $\eta$ before
-building the ROC should give $n_{\mathrm{subjets}}$ its discrimination back,
-because inside a narrow bin the effective threshold is nearly constant. It
-should do almost nothing to the other two, whose thresholds carry no $\eta$ at
-all. Figure~\ref{fig:auc_vs_eta} shows exactly that. The dotted horizontal lines
-are the inclusive values. For $\Psi(0.3)$ and $n_{\mathrm{SD}}$ the per-bin
-points sit on those lines. For $n_{\mathrm{subjets}}$ they sit well above: at
-HERA-300 it goes from $0.651$ pooled to $0.737$--$0.743$ bin by bin.
+According to Eq.~(\ref{eq:zeff}), the effective threshold of
+$n_{\mathrm{subjets}}$ is nearly constant inside a narrow $\eta$ bin. If the
+change of this threshold with $\eta$ is the reason for the lower AUC of
+$n_{\mathrm{subjets}}$ in the combined sample, its AUC should increase when the
+ROC curve is built separately in each $\eta$ bin. The AUC of the other two
+observables should not change, because their definitions do not depend on
+$\eta$. Figure~\ref{fig:auc_vs_eta} confirms this. The dotted horizontal lines
+show the inclusive values. For $\Psi(0.3)$ and $n_{\mathrm{SD}}$ the values in
+the individual bins agree with the inclusive values. For
+$n_{\mathrm{subjets}}$ they are clearly larger: at the HERA energy the AUC
+increases from $0.651$ for the combined sample to $0.737$--$0.743$ in the
+individual bins.
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.94\textwidth]{figures/fig_auc_vs_eta.pdf}
 \caption{AUC in each pseudorapidity bin (markers) against the inclusive value for
 the same sample (dotted horizontal lines). $\Psi(0.3)$ and $n_{\mathrm{SD}}$ are
-unaffected by pooling; $n_{\mathrm{subjets}}$ loses a large amount of
-discrimination to it. The $\eta \in [-1,0)$ bin is absent at 64 and 105~GeV,
+unaffected by combining the bins; $n_{\mathrm{subjets}}$ has a clearly lower
+AUC in the combined sample. The $\eta \in [-1,0)$ bin is absent at 64 and 105~GeV,
 where the sample has too few jets there.}
 \label{fig:auc_vs_eta}
 \end{figure*}
 
-This reverses the ordering of the two counting observables. Inclusively
-$n_{\mathrm{SD}}$ has the larger AUC at three of the four energies, by about
-$0.03$. In each of the fourteen $\eta$ bins with sufficient statistics,
-$n_{\mathrm{subjets}}$ has the larger AUC, by between $0.027$ and $0.072$. Which of
-the two counting observables looks better is therefore not a property of the
-observables on their own: it depends entirely on whether the measurement is
-quoted inclusively or differentially.
+As a result, the ordering of the two counting observables is reversed.
+Inclusively $n_{\mathrm{SD}}$ has the larger AUC at three of the four
+energies, by about $0.03$. In each of the fourteen $\eta$ bins with sufficient
+statistics, $n_{\mathrm{subjets}}$ has the larger AUC, by between $0.027$ and
+$0.072$. Which of the two counting observables performs better therefore
+depends on whether the measurement is made inclusively or in bins of
+pseudorapidity.
 
-The mean separation of Eq.~(\ref{eq:sep}) shows the same thing from the other
-side. Pooled over the window, $n_{\mathrm{subjets}}$ at HERA-300 gives
-$\mathcal{S} = 0.403$ against $0.485$ for $n_{\mathrm{SD}}$. Taken bin by bin it
-gives $0.657$, $0.649$, $0.671$ and $0.667$ --- larger than $n_{\mathrm{SD}}$
-everywhere, and remarkably stable, which is what one expects once the effective
-threshold of Eq.~(\ref{eq:zeff}) is held nearly fixed inside each bin. The
-pooled value is depressed not because the classes overlap but because the
-observable means move between bins: $\langle n_{\mathrm{subjets}}\rangle_{QQ}$
-runs from $4.25$ in the most backward bin to $2.49$ in the most forward.
+The mean separation of Eq.~(\ref{eq:sep}) leads to the same conclusion. For
+the combined sample at the HERA energy, $\mathcal{S} = 0.403$ for
+$n_{\mathrm{subjets}}$ and $0.485$ for $n_{\mathrm{SD}}$. In the four
+individual bins, $n_{\mathrm{subjets}}$ gives $0.657$, $0.649$, $0.671$ and
+$0.667$. These values are larger than those of $n_{\mathrm{SD}}$ in every bin
+and almost equal to each other, as expected if the effective threshold of
+Eq.~(\ref{eq:zeff}) is nearly constant inside each bin. The value for the
+combined sample is smaller because the mean of $n_{\mathrm{subjets}}$ changes
+from bin to bin: for quark jets it decreases from $4.25$ in the most backward
+bin to $2.49$ in the most forward bin.
 
-Splitting the pooled variance into within- and between-bin parts,
+The size of this effect can be quantified by splitting the variance of the
+combined sample into a within-bin and a between-bin part,
 \begin{equation}
-\sigma^2_{\mathrm{pool}} \;=\;
+\sigma^2_{\mathrm{comb}} \;=\;
 \underbrace{\bigl\langle \sigma^2_{\mathrm{bin}} \bigr\rangle_{\mathrm{bins}}}_{\text{within}}
 \;+\;
-\underbrace{\mathrm{Var}_{\mathrm{bins}}\bigl(\langle X\rangle_{\mathrm{bin}}\bigr)}_{\text{between}},
+\underbrace{\mathrm{Var}_{\mathrm{bins}}\bigl(\langle X\rangle_{\mathrm{bin}}\bigr)}_{\text{between}}.
 \label{eq:vardecomp}
 \end{equation}
-puts a number on the dilution. For $n_{\mathrm{subjets}}$ at HERA-300 the
-between-bin term is $26.6\%$ of the pooled QQ variance and $38.9\%$ of the
-pooled GG variance. For $n_{\mathrm{SD}}$ it is $0.0\%$ and $0.2\%$. So between
-a quarter and two fifths of the width of the pooled $n_{\mathrm{subjets}}$
-distribution is not class information at all: it is the $\cosh\eta$ of
-Eq.~(\ref{eq:zeff}) entering through the back door.
+For $n_{\mathrm{subjets}}$ at the HERA energy the between-bin term is $26.6\%$
+of the combined QQ variance and $38.9\%$ of the combined GG variance. For
+$n_{\mathrm{SD}}$ it is $0.0\%$ and $0.2\%$. Between a quarter and two fifths
+of the variance of the combined $n_{\mathrm{subjets}}$ distribution is
+therefore due to the $\eta$ dependence of Eq.~(\ref{eq:zeff}), which is the
+same for quark and gluon jets.
 
-Since that conclusion could be an artefact of one particular choice of bins, we
-repeated the exercise with uniform bins of varying width over a fixed range
-$-1 \le \eta < 2$, so that the widest case is the genuine pooled limit of the same
-jets. Table~\ref{tab:binwidth} and Fig.~\ref{fig:auc_vs_binwidth} give the
-jet-weighted mean AUC as the bin width shrinks from $3$ (one bin) to $0.25$
-(twelve bins). $\Psi(0.3)$ and $n_{\mathrm{SD}}$ move by no more than $0.007$
-across that whole range. $n_{\mathrm{subjets}}$ climbs by $0.055$ at 64~GeV and
-by $0.094$ at 300~GeV, rising monotonically as the bins narrow and flattening off
-below a width of about $0.5$. Its AUC already exceeds that of $n_{\mathrm{SD}}$ at a width
-of $1.5$ and remains larger as the bins narrow further; only in the fully pooled
-limit is the AUC of $n_{\mathrm{SD}}$ the larger one. The effect is therefore not a feature of the
-binning we happened to pick. It is controlled by how much jet-kinematic spread
-each bin still contains.
+To check that this conclusion does not depend on the choice of bins, the
+analysis was repeated with uniform bins of different widths over the same
+range, $-1 \le \eta < 2$. A width of $3$ corresponds to a single bin, that is,
+to the combined sample. Table~\ref{tab:binwidth} and
+Fig.~\ref{fig:auc_vs_binwidth} give the mean AUC, weighted by the number of
+jets in each bin, for bin widths from $3$ (one bin) to $0.25$ (twelve bins).
+In Fig.~\ref{fig:auc_vs_binwidth} each point is this mean AUC for one bin
+width. The rightmost point of each curve is the combined sample, and the bins
+become narrower from right to left. A flat curve means that the AUC of the
+observable does not depend on how the jets are binned in $\eta$.
+The AUC of $\Psi(0.3)$ and of $n_{\mathrm{SD}}$ changes by no more than
+$0.007$ over this range. The AUC of $n_{\mathrm{subjets}}$ increases by
+$0.055$ at 64~GeV and by $0.094$ at 300~GeV as the bins become narrower, and is
+almost constant below a width of about $0.5$. It already exceeds that of
+$n_{\mathrm{SD}}$ at a width of $1.5$; only for the single combined bin is the
+AUC of $n_{\mathrm{SD}}$ the larger one. The effect therefore does not depend
+on the particular choice of bins, but on the range of $\eta$ covered by each
+bin.
 
 \begin{table}[htbp]
 \caption{Jet-weighted mean AUC as a function of $\eta$ bin width, for uniform
-bins over $-1 \le \eta < 2$. A width of $3$ is a single pooled bin. Bins holding
+bins over $-1 \le \eta < 2$. A width of $3$ is a single combined bin. Bins holding
 fewer than 100 jets of either class are dropped, which at 64 and 105~GeV removes
 most of the narrowest binning; those two entries rest on limited statistics.}
 \label{tab:binwidth}
@@ -656,27 +682,18 @@ $\sqrt{s}$ [GeV] & width & $\Psi(r=0.3)$ & $n_{\mathrm{SD}}$ & $n_{\mathrm{subje
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.94\textwidth]{figures/fig_auc_vs_binwidth.pdf}
-\caption{Jet-weighted mean AUC against $\eta$ bin width, for uniform bins over
-$-1 \le \eta < 2$. A width of $3$ is the pooled limit. $\Psi(0.3)$ and
-$n_{\mathrm{SD}}$ are flat; $n_{\mathrm{subjets}}$ rises steadily as the bins
-narrow and already exceeds $n_{\mathrm{SD}}$ at a width of $1.5$.}
+\caption{Mean AUC, weighted by the number of jets in each bin, as a function
+of the $\eta$ bin width, for uniform bins over $-1 \le \eta < 2$. Each point
+is the mean over all bins of that width. The rightmost point (width $3$) is the
+combined sample, and the bins become narrower from right to left. The curves
+of $\Psi(0.3)$ and $n_{\mathrm{SD}}$ are flat, so their AUC does not depend on
+the binning. The AUC of $n_{\mathrm{subjets}}$ increases as the bins become
+narrower and already exceeds that of $n_{\mathrm{SD}}$ at a width of $1.5$.}
 \label{fig:auc_vs_binwidth}
 \end{figure*}
 
 $\Psi(0.3)$ has the largest AUC of the three in every bin, at every bin width
 and at every energy.
-
-\subsection{Colour-factor content}
-
-At HERA-300 we measure
-$\langle n_{\mathrm{SD}}\rangle_{\mathrm{GG}} /
- \langle n_{\mathrm{SD}}\rangle_{\mathrm{QQ}} = 4.41/3.47 = 1.27$, against the
-leading-logarithmic expectation $C_A/C_F = 2.25$ of Eq.~(\ref{eq:casimir}). That
-is well short of the asymptotic value, and it should be: the LL result assumes
-plenty of logarithmic room for primary-branch emissions, while a 10--20~GeV jet
-at $z_{\mathrm{cut}} = 0.1$ only has a handful of splittings that qualify. In this
-kinematic range $n_{\mathrm{SD}}$ is therefore far from the regime in which the
-leading-logarithmic expectation applies.
 
 \section{Discussion}\label{sec:discussion}
 
@@ -687,9 +704,9 @@ observables boil the jet down to a count of splittings above a threshold. They
 throw away everything below it and treat everything above it the same. The
 integrated jet shape sets no threshold at all: every constituent counts, in
 proportion to its transverse energy, and the radial profile covers hard and soft
-emissions alike. When there are only a few splittings above threshold to begin
-with --- and Sec.~\ref{sec:results} shows that is the case here --- the information
-below the threshold is a large part of the total.
+emissions alike. When only a few splittings pass the threshold, as is the case here
+(Fig.~\ref{fig:dist_comparison}), the information below the threshold is a
+large part of the total.
 
 Robustness is the second reason. Apart from the choice of $r$, $\Psi(r)$ has no
 tagging parameter, and $r$ is less a tuning knob than a choice of where to read a
@@ -713,7 +730,7 @@ with $n_{\mathrm{SD}}$, for which no $ep$ measurement exists.
 
 The choice between the two counting observables is not settled in the abstract:
 it follows from how the measurement is presented. If the result is quoted
-inclusively in $\eta$, use $n_{\mathrm{SD}}$, which is unaffected by pooling and
+inclusively in $\eta$, use $n_{\mathrm{SD}}$, which is unaffected by combining and
 has the larger AUC by about $0.03$. If it is quoted differentially, which is the more
 natural way to publish, use $n_{\mathrm{subjets}}$, which has the larger AUC in every
 bin. Section~\ref{sec:etabins} shows that bins of width $1.5$ or
@@ -730,7 +747,7 @@ tested it here, but it is a cheap change for any future analysis.
 
 What should not be done is to quote $n_{\mathrm{subjets}}$ inclusively over a
 wide $\eta$ range without saying so. Its discrimination power is real, but
-pooling throws much of it away, and over the full $-4 < \eta < 4$ acceptance the
+combining throws much of it away, and over the full $-4 < \eta < 4$ acceptance the
 loss is severe.
 
 \section{Conclusion}\label{sec:conclusion}
@@ -756,9 +773,9 @@ $z_{\mathrm{eff}} = \sqrt{y_{\mathrm{cut}}}\,\cosh\eta$, rising from about
 $0.022$ centrally to $0.137$ at $\eta = 2.5$. $n_{\mathrm{SD}}$ cuts at
 $z > 0.1$ everywhere. The prediction that
 $\langle n_{\mathrm{subjets}}\rangle$ falls linearly in $\ln\cosh\eta$ is
-confirmed at $r^2 = 0.991$. Pooled over $\eta$, $n_{\mathrm{subjets}}$ is
+confirmed at $r^2 = 0.991$. Combined over $\eta$, $n_{\mathrm{subjets}}$ is
 therefore a different measurement in each part of the range, and the resulting
-dilution puts $27$--$39\%$ of its HERA-300 variance in the between-bin term
+dilution puts $27$--$39\%$ of its variance at the HERA energy in the between-bin term
 against under $0.2\%$ for $n_{\mathrm{SD}}$; inclusively $n_{\mathrm{SD}}$ has the
 larger AUC by about $0.03$. When the jets are binned in $\eta$ the dilution is
 removed and the ordering reverses: $n_{\mathrm{subjets}}$ has the larger AUC in
@@ -796,8 +813,8 @@ Section~\ref{sec:etabins} quotes per-bin areas but shows the curves only in
 aggregate. Figures~\ref{fig:app_roc_300} and \ref{fig:app_roc_64} give the
 underlying ROC curves bin by bin, at the highest and lowest energies in the
 study. The reversal discussed in the main text is visible directly: in every
-panel the $n_{\mathrm{subjets}}$ curve lies above the $n_{\mathrm{SD}}$ curve,
-the opposite of what the pooled measurement in Fig.~\ref{fig:roc_panels} shows.
+bin the $n_{\mathrm{subjets}}$ curve lies above the $n_{\mathrm{SD}}$ curve,
+the opposite of what the combined measurement in Fig.~\ref{fig:roc_panels} shows.
 
 At $\sqrt{s} = 64$~GeV only three bins are shown. The sample has just ten GG
 jets with $\eta \in [-1,0)$, too few for a meaningful ROC, so that bin is

@@ -85,7 +85,7 @@ def fig_paper_comparison(d, sqrts, out_path):
     pooled, so the moving threshold and the fixed one sit side by side."""
     cols = [((-1.0, 0.0), r"$-1 < \eta < 0$"),
             ((1.5, 2.0),  r"$1.5 < \eta < 2$"),
-            (WINDOW,      r"$-1 < \eta < 2$ (pooled)")]
+            (WINDOW,      r"$-1 < \eta < 2$ (combined)")]
     rows = [("jet_nsubjets", r"$n_{\mathrm{subjets}}$"),
             ("jet_nsd",      r"$n_{\mathrm{SD}}$")]
     edges = np.arange(-0.5, 10.5, 1.0)
