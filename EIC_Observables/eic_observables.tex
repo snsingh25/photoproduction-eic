@@ -76,43 +76,42 @@ We compare three jet-substructure quark/gluon discriminators in $ep$ photoproduc
 
 The identification of quark and gluon jets is a long-standing problem in jet
 substructure~\cite{Gallicchio_2013,gras2017systematics}. At leading logarithmic
-accuracy the two radiate in proportion to the colour charge of the parton that
-made them, so a gluon jet radiates more than a quark jet of the same
-energy~\cite{Ellis:1991qcd,PDG_QCD}. Any observable built from the energy and
-angles inside a jet picks up part of that difference, which is why many such observables have
-been proposed. The list runs from the jet shapes and subjet multiplicities
-measured at LEP and
+accuracy, the amount of radiation in a jet is proportional to the colour charge
+of the parton that initiates it, so a gluon jet radiates more than a quark jet
+of the same energy~\cite{Ellis:1991qcd,PDG_QCD}. Gluon jets therefore contain
+more particles and are broader than quark jets. Many observables have been
+proposed to measure this difference. They include the jet shapes and subjet
+multiplicities measured at LEP and
 HERA~\cite{opal1993study,aleph2000measurements,zeus1998measurement,Chekanov2004-te},
-through grooming observables such as the iterated soft-drop
-multiplicity~\cite{Frye:2017yrw,Larkoski:2014wba} and
-angularities~\cite{Larkoski:2014gra}, to deep networks that read the jet
-constituents directly~\cite{Komiske_2018,Metodiev_2018,larkoski2020jet}. Which
-one is best has no single answer. It depends on the collider, the energy range,
-how much data there is, and how much weight one puts on being able to read the
-result physically.
+observables based on jet grooming such as the iterated soft-drop
+multiplicity~\cite{Frye:2017yrw,Larkoski:2014wba},
+angularities~\cite{Larkoski:2014gra}, and machine-learning methods that use
+the jet constituents
+directly~\cite{Komiske_2018,Metodiev_2018,larkoski2020jet}. The performance of
+each observable depends on the collider, on the jet energy range and on the
+size of the available sample.
 
 The Electron-Ion Collider~(EIC), under construction at Brookhaven National
-Laboratory~\cite{Accardi:2012qut,khalek2022science}, will provide a new environment for jet-substructure studies, and jets are
-expected to play a large part in its
-programme~\cite{PhysRevD_101,Arratia_2020}. Photoproduction
-there sits in its own kinematic region: jets are softer than at HERA, direct and
-resolved photon processes mix in proportions that change smoothly with
-$\sqrt{s}$, and there is far less underlying-event activity than in $pp$
-collisions. That makes it a good place both to study jet substructure in its own
-right and to test taggers before using them somewhere busier. It also brings a
-constraint. The EIC has no data yet, so any choice that needs tuning has to be
-defended without a calibration to lean on.
+Laboratory~\cite{Accardi:2012qut,khalek2022science}, will provide a new
+environment for jet-substructure studies, and jets are expected to play a large
+part in its programme~\cite{PhysRevD_101,Arratia_2020}. Jets in
+photoproduction at the EIC have lower transverse energies than at HERA, and the
+relative contributions of the direct and resolved photon processes change with
+the centre-of-mass energy~\cite{Singh:2026photo}. Since no EIC data exist yet,
+an observable that depends on tunable parameters cannot be calibrated on data.
+This favours observables with few parameters and observables that have already
+been measured at HERA.
 
-This paper builds directly on our earlier study of quark and gluon jets in
-photoproduction at the EIC~\cite{Singh:2026photo}. That work set up the dijet
-samples used here and separated quark- from gluon-enriched jets with the
-integrated jet shape $\Psi(r)$, cutting on it to label jets as thin or thick. The
-choice of $\Psi(r)$ was made so the results could be compared directly with the
-published HERA-ZEUS measurements, which is a sound reason, but it was never
-weighed against the alternatives at EIC energies. Closing that gap is the point
-of this paper.
+This paper builds on our earlier study of quark and gluon jets in
+photoproduction at the EIC~\cite{Singh:2026photo}. In that work, dijet samples
+were generated at HERA and EIC energies, and quark-enriched and gluon-enriched
+jet samples were selected with cuts on the integrated jet shape $\Psi(r)$,
+which label jets as thin or thick. The integrated jet shape was chosen because
+it allows a direct comparison with the published ZEUS measurements. Its
+performance was not compared with that of other substructure observables at
+EIC energies. This paper makes that comparison.
 
-We therefore compare three substructure observables --- the integrated jet shape
+We compare three substructure observables --- the integrated jet shape
 $\Psi(r)$, the $k_T$ exclusive subjet multiplicity $n_{\mathrm{subjets}}$, and
 the iterated soft-drop multiplicity $n_{\mathrm{SD}}$ --- on the same jets,
 reconstructed in the same way, at four centre-of-mass energies covering HERA and
@@ -124,9 +123,10 @@ the EIC.
 We find two main results. First, when all jets in the analysis window are
 combined, the integrated jet shape gives the best discrimination at every energy,
 followed by $n_{\mathrm{SD}}$ and then $n_{\mathrm{subjets}}$. Second, the
-order of the two counting observables depends on how the jets are grouped:
-inclusively $n_{\mathrm{SD}}$ performs better, but when the jets are divided
-into pseudorapidity bins $n_{\mathrm{subjets}}$ performs better in every bin.
+order of the two counting observables depends on whether the jets are binned
+in pseudorapidity. When all jets are combined, $n_{\mathrm{SD}}$ performs
+better. When the jets are divided into pseudorapidity bins,
+$n_{\mathrm{subjets}}$ performs better in every bin.
 We show that this happens because the resolution scale of
 $n_{\mathrm{subjets}}$ is set by the jet energy, not by its transverse
 momentum, and therefore changes with the jet pseudorapidity as $\cosh\eta$. We attribute the
@@ -460,8 +460,8 @@ $-4 < \eta < 4$, the AUC of the subjet multiplicity appears to decrease
 considerably with energy, from $0.652$ at 64~GeV to $0.526$ at 300~GeV.
 Higher $\sqrt{s}$ pushes a
 larger fraction of the sample into the forward region, and
-Sec.~\ref{sec:etabins} shows that the forward region is precisely where
-$n_{\mathrm{subjets}}$ fails. Restricting all four samples to the same
+Sec.~\ref{sec:etabins} shows that the forward region is where the
+discrimination of $n_{\mathrm{subjets}}$ is weakest. Restricting all four samples to the same
 $-1 \le \eta < 2$ removes the apparent trend entirely.
 
 \begin{figure}[tb]
@@ -700,55 +700,53 @@ and at every energy.
 \subsection{Performance of the integrated jet shape}
 
 The three observables differ in how much of the jet they use. Both counting
-observables boil the jet down to a count of splittings above a threshold. They
-throw away everything below it and treat everything above it the same. The
-integrated jet shape sets no threshold at all: every constituent counts, in
-proportion to its transverse energy, and the radial profile covers hard and soft
-emissions alike. When only a few splittings pass the threshold, as is the case here
-(Fig.~\ref{fig:dist_comparison}), the information below the threshold is a
-large part of the total.
+observables reduce the jet to the number of splittings above a threshold. They
+do not use the radiation below the threshold, and they do not distinguish
+between the splittings above it. The integrated jet shape has no threshold:
+every constituent contributes in proportion to its transverse energy, so both
+hard and soft emissions are included. When only a few splittings pass the
+threshold, as is the case here (Fig.~\ref{fig:dist_comparison}), the
+information below the threshold is a large part of the total.
 
-Robustness is the second reason. Apart from the choice of $r$, $\Psi(r)$ has no
-tagging parameter, and $r$ is less a tuning knob than a choice of where to read a
-profile you have measured in full. $n_{\mathrm{SD}}$ comes with
-$(z_{\mathrm{cut}}, \beta)$ and $n_{\mathrm{subjets}}$ with $y_{\mathrm{cut}}$,
-and each of those thresholds has to be chosen before the observable can be
-used. For
-a first measurement at a facility with no data yet, having fewer such choices to
-defend is worth a lot.
+The second difference is the number of parameters. Apart from the radius $r$,
+$\Psi(r)$ has no parameter, and a different $r$ only selects a different point
+of the same measured jet profile. $n_{\mathrm{SD}}$ depends on
+$(z_{\mathrm{cut}}, \beta)$ and $n_{\mathrm{subjets}}$ on
+$y_{\mathrm{cut}}$, and these thresholds have to be chosen before the
+observable can be used. For a first measurement at a facility without data,
+an observable with fewer parameters to choose is an advantage.
 
 \subsection{Implications for EIC measurements}
 
-These results point to a concrete recommendation. For the first round of EIC
-jet-substructure measurements, the integrated jet shape is the right choice: it
-separates the classes best of the three, it holds up across the full EIC energy
-range and matches the HERA reference, it adds no tagging parameter beyond the
-choice of $r$, and it can be compared directly with the archival ZEUS
-measurements. That last point is shared with $n_{\mathrm{subjets}}$, whose
-$y_{\mathrm{cut}}$ we fixed to the HERA convention for the same reason, but not
-with $n_{\mathrm{SD}}$, for which no $ep$ measurement exists.
+For the first EIC jet-substructure measurements, these results favour the
+integrated jet shape. It gives the best separation of the three observables,
+its AUC changes little between the EIC energies and the HERA energy, it has no
+parameter other than $r$, and it can be compared directly with the published
+ZEUS measurements. The subjet multiplicity has also been measured at
+HERA~\cite{Chekanov2004-te}. For $n_{\mathrm{SD}}$, to our knowledge, no $ep$
+measurement exists.
 
-The choice between the two counting observables is not settled in the abstract:
-it follows from how the measurement is presented. If the result is quoted
-inclusively in $\eta$, use $n_{\mathrm{SD}}$, which is unaffected by combining and
-has the larger AUC by about $0.03$. If it is quoted differentially, which is the more
-natural way to publish, use $n_{\mathrm{subjets}}$, which has the larger AUC in every
-bin. Section~\ref{sec:etabins} shows that bins of width $1.5$ or
+The choice between the two counting observables depends on how the measurement
+is made. If the result is given inclusively in $\eta$, $n_{\mathrm{SD}}$ is
+the better choice: it is unaffected by combining jets from different $\eta$
+and has the larger AUC by about $0.03$. If the result is given in bins of
+$\eta$, $n_{\mathrm{subjets}}$ is the better choice, since it has the larger
+AUC in every bin. Section~\ref{sec:etabins} shows that bins of width $1.5$ or
 narrower are sufficient for $n_{\mathrm{subjets}}$ to outperform
 $n_{\mathrm{SD}}$.
 
-There is also a third option, which this analysis points to but does not pursue.
-Since the problem is the $\cosh\eta$ in Eq.~(\ref{eq:zeff}), it can be removed
-at the source by scaling $y_{\mathrm{cut}}$ by $1/\cosh^2\eta$, or equivalently
-by reclustering in a frame where the jet is central. That would make
-$n_{\mathrm{subjets}}$ behave like a genuinely scale-invariant counter and
-should recover its per-bin performance without any binning at all. We have not
-tested it here, but it is a cheap change for any future analysis.
+A third option follows from this analysis but is not studied here. The
+$\eta$ dependence comes from the factor $\cosh\eta$ in
+Eq.~(\ref{eq:zeff}). It can be removed by scaling $y_{\mathrm{cut}}$ by
+$1/\cosh^2\eta$, or equivalently by reclustering the jet in a frame in which
+it is central. The threshold of $n_{\mathrm{subjets}}$ would then be the same
+at all $\eta$, and its AUC in the combined sample is expected to be close to
+the values found in the individual bins. We have not tested this.
 
-What should not be done is to quote $n_{\mathrm{subjets}}$ inclusively over a
-wide $\eta$ range without saying so. Its discrimination power is real, but
-combining throws much of it away, and over the full $-4 < \eta < 4$ acceptance the
-loss is severe.
+If $n_{\mathrm{subjets}}$ is measured inclusively over a wide range of
+$\eta$, its discrimination is reduced, and this should be taken into account
+when it is compared with other observables. Over the full acceptance
+$-4 < \eta < 4$ its AUC at 300~GeV is only $0.526$.
 
 \section{Conclusion}\label{sec:conclusion}
 
@@ -764,42 +762,42 @@ $\sqrt{s} = 64$, $105$, $141$ and $300$~GeV. The iterated soft-drop multiplicity
 follows at $0.656$--$0.684$, and the subjet multiplicity gives
 $0.641$--$0.655$. All three are close to flat in $\sqrt{s}$.
 
-\textit{Second}, which of the two counting observables is better depends on how
-the measurement is binned, and the reason is a property of the $k_T$ exclusive
-algorithm rather than of the physics. Its $y_{\mathrm{cut}}$ is normalised to
-the summed constituent energy, so the jet transverse momentum cancels and the
-effective momentum-fraction threshold becomes
-$z_{\mathrm{eff}} = \sqrt{y_{\mathrm{cut}}}\,\cosh\eta$, rising from about
-$0.022$ centrally to $0.137$ at $\eta = 2.5$. $n_{\mathrm{SD}}$ cuts at
-$z > 0.1$ everywhere. The prediction that
-$\langle n_{\mathrm{subjets}}\rangle$ falls linearly in $\ln\cosh\eta$ is
-confirmed at $r^2 = 0.991$. Combined over $\eta$, $n_{\mathrm{subjets}}$ is
-therefore a different measurement in each part of the range, and the resulting
-dilution puts $27$--$39\%$ of its variance at the HERA energy in the between-bin term
-against under $0.2\%$ for $n_{\mathrm{SD}}$; inclusively $n_{\mathrm{SD}}$ has the
-larger AUC by about $0.03$. When the jets are binned in $\eta$ the dilution is
-removed and the ordering reverses: $n_{\mathrm{subjets}}$ has the larger AUC in
-all fourteen bins, by $0.027$ to $0.072$, because in the central region it
-resolves emissions about five times softer than $n_{\mathrm{SD}}$ does. A scan
-over bin width shows that its AUC already exceeds that of $n_{\mathrm{SD}}$
-at $\Delta\eta = 1.5$, while $\Psi(0.3)$ and $n_{\mathrm{SD}}$ shift by
-less than $0.007$ across the entire scan.
+\textit{Second}, which of the two counting observables performs better depends
+on how the jets are binned in pseudorapidity. The reason is a property of the
+$k_T$ exclusive algorithm. Its $y_{\mathrm{cut}}$ is normalised to the summed
+constituent energy, so the jet transverse momentum cancels and the effective
+momentum-fraction threshold is
+$z_{\mathrm{eff}} = \sqrt{y_{\mathrm{cut}}}\,\cosh\eta$. It increases from
+about $0.022$ at $\eta = 0$ to $0.137$ at $\eta = 2.5$, while
+$n_{\mathrm{SD}}$ has the threshold $z > 0.1$ at all $\eta$. The prediction
+that $\langle n_{\mathrm{subjets}}\rangle$ decreases linearly in
+$\ln\cosh\eta$ is confirmed, with $r^2 = 0.991$. When jets from different
+$\eta$ are combined, they are counted with different thresholds. At the HERA
+energy this accounts for $27$--$39\%$ of the variance of
+$n_{\mathrm{subjets}}$, against less than $0.2\%$ for $n_{\mathrm{SD}}$, and
+inclusively $n_{\mathrm{SD}}$ has the larger AUC by about $0.03$. When the
+jets are binned in $\eta$ the ordering reverses: $n_{\mathrm{subjets}}$ has
+the larger AUC in all fourteen bins, by $0.027$ to $0.072$, because in the
+central region it resolves emissions about five times softer than
+$n_{\mathrm{SD}}$. A scan over the bin width shows that its AUC already
+exceeds that of $n_{\mathrm{SD}}$ at a width of $1.5$, while the AUC of
+$\Psi(0.3)$ and of $n_{\mathrm{SD}}$ changes by less than $0.007$ over the
+whole scan.
 
 \textit{Third}, we attribute the better performance of the integrated jet
-shape to the fact that it uses the whole radial
-energy distribution, hard splittings and soft ones alike, instead of counting
-only what clears a threshold. At the low jet transverse energies of EIC
-photoproduction few emissions clear such a threshold, so the counting
+shape to the fact that it uses the whole radial energy distribution of the
+jet, including both hard and soft emissions, while the counting observables
+use only the emissions above a threshold. At the low jet transverse energies
+of EIC photoproduction few emissions pass such a threshold, so the counting
 observables use a smaller part of the jet.
 
-Taken together, this is why we would put $\Psi(r=0.3)$ forward as the headline
-discriminant for the first round of EIC jet-substructure measurements: it keeps
-the number of tagging parameters to a minimum and it can be compared directly
-with the published HERA-ZEUS data. $n_{\mathrm{SD}}$ is the natural follow-up,
-especially once there is real data to calibrate against and enough of it to tune
-an operating point. We hope what we have done here is useful to the EIC
-programme in two ways: as a benchmark for comparing taggers, and as the
-generator-level baseline that detector systematics can later be quoted against.
+Based on these results, we propose $\Psi(r=0.3)$ as the main quark/gluon
+discriminant for the first EIC jet-substructure measurements. It has the
+smallest number of parameters and it can be compared directly with the
+published ZEUS data. $n_{\mathrm{SD}}$ is a natural next step once data are
+available to calibrate it and to choose a working point. The results presented
+here can serve as a generator-level reference for comparing discriminants at
+the EIC and for later studies of detector effects.
 
 \bibliography{EIC_Observables}
 
