@@ -253,7 +253,7 @@ of constituent $i$ from the jet axis and $\Theta$ is the step function. By
 construction $\Psi(r = R) = 1$. We use $r = 0.3$ as the working point for the
 gluon-jet classification, as in the companion
 analysis~\cite{Singh:2026photo} and in the ZEUS
-measurements~\cite{zeus1998measurement,Chekanov2004-te}.
+measurement~\cite{Chekanov2004-te}.
 
 Quark jets are more collimated than gluon jets of the same $E_T$, so on average
 a quark jet has a larger $\Psi(0.3)$ than a gluon jet. The two multiplicities
@@ -281,15 +281,19 @@ in order of increasing $d_{ij}$ until every remaining pair satisfies
 $d_{ij} > y_{\mathrm{cut}}\,Q^2$. The objects that remain at this point are
 the subjets, and counting them gives the subjet multiplicity
 $n_{\mathrm{subjets}}$. We take
-$y_{\mathrm{cut}} = 5\times10^{-4}$, a value used in the HERA
-measurements~\cite{Chekanov2004-te}.
+$y_{\mathrm{cut}} = 5\times10^{-4}$, the value used in the ZEUS
+measurement~\cite{Chekanov2004-te}.
 
 The quantity $Q$ in this condition is the sum of the energies of the jet
 constituents, which is close to the jet energy. The threshold
 $y_{\mathrm{cut}}\,Q^2$ therefore increases with the jet energy. Two jets with
 the same transverse momentum but different pseudorapidities have different
-energies, and so they have different thresholds. The consequences of this are
-discussed in Secs.~\ref{sec:scale} and~\ref{sec:etabins}.
+energies, and so they have different thresholds. This differs from the ZEUS
+measurement~\cite{Chekanov2004-te}, in which the threshold is
+$y_{\mathrm{cut}}\,(E_T^{\mathrm{jet}})^2$ and does not depend on the jet
+pseudorapidity. The two definitions agree at $\eta = 0$. The consequences of
+the definition used here are discussed in Secs.~\ref{sec:scale}
+and~\ref{sec:etabins}.
 
 \subsection{Iterated soft-drop multiplicity}
 
@@ -404,9 +408,9 @@ $N_{\mathrm{QQ}}$, $N_{\mathrm{GG}}$ and $N_{\mathrm{GQ}}$ jets,
 \end{equation}
 where $\varepsilon_{\mathrm{GQ}}$ is the fraction of jets from GQ events that
 pass the cut.
-Every efficiency and purity quoted here is an ensemble-level number: it is a
-fraction within a population of classified jets, not a calibrated probability
-for any individual jet.
+The efficiencies and the purity defined here are properties of a sample of
+jets: they are fractions of jets that pass a cut, not probabilities assigned
+to an individual jet.
 
 \section{Results}\label{sec:results}
 
@@ -485,7 +489,7 @@ explain why.
 \subsection{The resolution scale of $n_{\mathrm{subjets}}$}\label{sec:scale}
 
 The exclusive $k_T$ subjet multiplicity is usually described as counting
-objects above a fixed momentum scale. However, the standard implementation
+objects above a fixed momentum scale. However, the implementation used here
 does not do this, as the $y_{\mathrm{cut}}$ condition is normalised to $Q^2$,
 the squared sum of constituent \emph{energies}. A pair is resolved when
 \begin{equation}
@@ -511,11 +515,12 @@ $n_{\mathrm{SD}}$, by contrast, cuts at $z > z_{\mathrm{cut}} = 0.1$ everywhere.
 Equation~(\ref{eq:zeff}) leads to a testable prediction. Counting observables
 accumulate emissions logarithmically, $\langle n\rangle \propto \ln(1/z)$, so
 $\langle n_{\mathrm{subjets}}\rangle$ should fall linearly in $\ln\cosh\eta$ at
-fixed $p_T$. Measured on quark jets with $11 < p_T < 16$~GeV in the HERA sample,
+fixed $p_T$. Measured on quark jets with $11 < p_T < 16$~GeV in the HERA sample, in seven
+$\eta$ bins of width $0.5$ covering $-0.5 \le \eta < 3$,
 $\langle n_{\mathrm{subjets}}\rangle$ shows a linear decrease: a linear fit
-gives
-$\langle n_{\mathrm{subjets}}\rangle = 4.35 - 1.53\,\ln\cosh\eta$ with
-$r^2 = 0.991$, while $\langle n_{\mathrm{SD}}\rangle$ stays between $3.42$ and
+to the seven points gives
+$\langle n_{\mathrm{subjets}}\rangle = 4.35 - 1.53\,\ln\cosh\eta$ with a
+squared correlation coefficient $r^2 = 0.991$, while $\langle n_{\mathrm{SD}}\rangle$ stays between $3.42$ and
 $3.48$ over the same range. Binned in jet energy rather than $\eta$,
 $\langle n_{\mathrm{subjets}}\rangle$ falls from $4.23$ at $E = 10$--$20$~GeV to
 $1.50$ at $70$--$120$~GeV, while $\langle n_{\mathrm{SD}}\rangle$ holds at
@@ -724,7 +729,8 @@ integrated jet shape. It gives the best separation of the three observables,
 its AUC changes little between the EIC energies and the HERA energy, it has no
 parameter other than $r$, and it can be compared directly with the published
 ZEUS measurements. The subjet multiplicity has also been measured at
-HERA~\cite{Chekanov2004-te}. For $n_{\mathrm{SD}}$, to our knowledge, no $ep$
+HERA~\cite{Chekanov2004-te}, with a threshold normalised to the jet
+transverse energy and not to the jet energy as here. For $n_{\mathrm{SD}}$, to our knowledge, no $ep$
 measurement exists.
 
 The choice between the two counting observables depends on how the measurement
@@ -742,7 +748,9 @@ Eq.~(\ref{eq:zeff}). It can be removed by scaling $y_{\mathrm{cut}}$ by
 $1/\cosh^2\eta$, or equivalently by reclustering the jet in a frame in which
 it is central. The threshold of $n_{\mathrm{subjets}}$ would then be the same
 at all $\eta$, and its AUC in the combined sample is expected to be close to
-the values found in the individual bins. We have not tested this.
+the values found in the individual bins. This is the normalisation of the ZEUS
+measurement~\cite{Chekanov2004-te}, in which the threshold is
+$y_{\mathrm{cut}}\,(E_T^{\mathrm{jet}})^2$. We have not tested this.
 
 If $n_{\mathrm{subjets}}$ is measured inclusively over a wide range of
 $\eta$, its discrimination is reduced, and this should be taken into account
@@ -764,8 +772,8 @@ follows at $0.656$--$0.684$, and the subjet multiplicity gives
 $0.641$--$0.655$. All three are close to flat in $\sqrt{s}$.
 
 \textit{Second}, which of the two counting observables performs better depends
-on how the jets are binned in pseudorapidity. The reason is a property of the
-$k_T$ exclusive algorithm. Its $y_{\mathrm{cut}}$ is normalised to the summed
+on how the jets are binned in pseudorapidity. The reason is the normalisation of the resolution scale of
+$n_{\mathrm{subjets}}$ used here. The $y_{\mathrm{cut}}$ is normalised to the summed
 constituent energy, so the jet transverse momentum cancels and the effective
 momentum-fraction threshold is
 $z_{\mathrm{eff}} = \sqrt{y_{\mathrm{cut}}}\,\cosh\eta$. It increases from
@@ -802,6 +810,7 @@ the EIC and for later studies of detector effects.
 
 \bibliography{EIC_Observables}
 
+\clearpage
 \appendix
 
 \section{Supplementary material}\label{sec:appendix}
